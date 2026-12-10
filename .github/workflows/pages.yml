@@ -1,0 +1,41 @@
+name: pages
+# Builds the plugin index page (index.html, feed.xml, probe.json) on every push to main,
+# and after the weekly load test (its commit uses GITHUB_TOKEN, which does not trigger push workflows).
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [weekly plugin load test]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m l2i site data ../site
+        working-directory: index
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

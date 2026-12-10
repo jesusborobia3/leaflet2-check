@@ -70,6 +70,8 @@ Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A 
 
 ## Plugin index
 
+**Results: <https://jesusborobia3.github.io/leaflet2-check/>** (a filterable table of every plugin, what the author declares next to what the test shows, and the first error), with an [RSS feed](https://jesusborobia3.github.io/leaflet2-check/feed.xml) of plugins whose result changes.
+
 `index/` tests the plugins from the [official Leaflet plugin list](https://leafletjs.com/plugins.html) against Leaflet 2. The list has a `compatible-v2` field, but the authors fill it in themselves and nobody checks it. For each plugin on npm, the index:
 
 1. installs the latest version, and also the newest prerelease (`beta`, `next`, `alpha`...) when it is newer than `latest` (`--ignore-scripts`, with an empty environment),
@@ -83,7 +85,10 @@ A [weekly workflow](.github/workflows/weekly.yml) re-reads the plugin list, pick
 ```sh
 cd index/probe && npm install && cd ..
 python3 -m l2i probe data/plugins.json data/probe.json --limit 20 --max-minutes 30
+python3 -m l2i site data ../site    # the web page, into site/
 ```
+
+The week's level changes go to `index/data/events.json` and from there to the RSS. The first full pass is not news, so it adds nothing to the feed.
 
 ## Tested against
 

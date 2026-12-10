@@ -2,6 +2,8 @@
   python -m l2i catalog <ruta a docs/_plugins> data/plugins.json
   python -m l2i leaflet-target          (la versión 2.x más nueva publicada en npm)
   python -m l2i probe data/plugins.json data/probe.json [--limit N] [--max-minutes M]
+  python -m l2i events <probe anterior> data/probe.json data/events.json [--date AAAA-MM-DD]
+  python -m l2i site data ../site [--base-url URL]
 """
 from __future__ import annotations
 
@@ -84,6 +86,16 @@ def main(argv: list[str]) -> int:
 
         results = save(probe_all(rows, Path(".cache/probe"), done, limit, deadline=deadline, on_progress=save))
         print(f"{len(results)} probados con leaflet {ver}: {dict(Counter(r['level'] for r in results.values()))}")
+        return 0
+    if len(argv) >= 4 and argv[0] == "events":
+        from .events import run
+        day = argv[argv.index("--date") + 1] if "--date" in argv else None
+        return run(Path(argv[1]), Path(argv[2]), Path(argv[3]), Path(argv[2]).parent / "plugins.json", day)
+    if len(argv) >= 3 and argv[0] == "site":
+        from .site import BASE_URL, build
+        base = argv[argv.index("--base-url") + 1] if "--base-url" in argv else BASE_URL
+        s = build(Path(argv[1]), Path(argv[2]), base)
+        print(f"web: {s['total']} plugins, {s['levels']}")
         return 0
     print(__doc__)
     return 2

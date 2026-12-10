@@ -40,16 +40,21 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m l2i catalog "$RUNNER_TEMP/leaflet/docs/_plugins" data/plugins.json
+      - name: Keep last week's results (for the RSS of changes)
+        run: cp index/data/probe.json "$RUNNER_TEMP/probe-prev.json" || echo '{}' > "$RUNNER_TEMP/probe-prev.json"
       - name: Load test
         working-directory: index
         # Third-party plugin code runs here. probe.py installs with --ignore-scripts and runs
         # node with an empty environment (no token), a temporary HOME and a timeout.
         run: python -m l2i probe data/plugins.json data/probe.json --max-minutes 300
+      - name: Status changes since last week
+        working-directory: index
+        run: python -m l2i events "$RUNNER_TEMP/probe-prev.json" data/probe.json data/events.json
       - name: Commit results
         run: |
           git config user.name "leaflet2-check bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index/data/plugins.json index/data/probe.json index/probe/package.json
+          git add index/data/plugins.json index/data/probe.json index/data/events.json index/probe/package.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "index: weekly load test $(date -u +%F)"
           git push
