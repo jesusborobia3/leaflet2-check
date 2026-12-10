@@ -22,3 +22,18 @@ jobs:
         with:
           path: test/fixtures/app
           fail-on: none
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pytest
+      - run: npm install --ignore-scripts --no-audit --no-fund
+        working-directory: index/probe
+      - run: python -m pytest -q
+        working-directory: index

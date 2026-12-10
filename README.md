@@ -36,6 +36,19 @@ src/map.js
 
 Each finding shows up as an annotation on the line, so a PR that bumps `leaflet` to 2.x shows what is left to change.
 
+## Plugins in your package.json
+
+The tool ships with the latest results of the plugin load test below (`index/data/probe.json`). If a dependency in your `package.json` is a plugin from the official list that does not load on Leaflet 2, you get a finding on that line:
+
+```
+package.json
+  7:5  warning  leaflet-gpx@2.2.0 does not load on Leaflet 2.0.0-beta.6 (TypeError: L.Icon.Default is not a constructor).
+                Its prerelease leaflet-gpx@3.0.0-beta.3 loads. This is a load test, not a functional one.
+           -> "leaflet-gpx": "3.0.0-beta.3"
+```
+
+It is an `error` when neither the latest release nor a newer prerelease loads, and a `warning` when only a prerelease loads, when the plugin only works with a global `window.L`, or when it loads but logs errors. Use `--index <file>` to point at another results file, or `--no-index` to skip this check.
+
 ## What it checks
 
 | Severity | Meaning |
@@ -55,19 +68,21 @@ It is a pattern scanner, not a type checker:
 
 Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A rule that is wrong or missing is a bug: please open an issue with the line of code.
 
-## Plugin index (work in progress)
+## Plugin index
 
 `index/` tests the plugins from the [official Leaflet plugin list](https://leafletjs.com/plugins.html) against Leaflet 2. The list has a `compatible-v2` field, but the authors fill it in themselves and nobody checks it. For each plugin on npm, the index:
 
-1. installs the latest version (`--ignore-scripts`, with an empty environment),
+1. installs the latest version, and also the newest prerelease (`beta`, `next`, `alpha`...) when it is newer than `latest` (`--ignore-scripts`, with an empty environment),
 2. bundles it with esbuild the way an app would (`browser` > `module` > `main`, with `leaflet` external),
 3. loads it in jsdom next to Leaflet 2, first as an ES module with no global `L` and then with `window.L` (what `dist/leaflet-global.js` gives you).
 
 Each plugin gets one level: `loads`, `loads-with-errors`, `global-only`, `fails` (with the first error), `install-failed` or `not-on-npm`. "Loads" means the file runs without throwing. It does not mean every feature works.
 
+A [weekly workflow](.github/workflows/weekly.yml) re-reads the plugin list, picks the newest Leaflet 2.x on npm and retests every plugin whose version changed, then commits `index/data/`. To run it locally:
+
 ```sh
 cd index/probe && npm install && cd ..
-python3 -m l2i probe data/plugins.json data/probe.json --limit 20
+python3 -m l2i probe data/plugins.json data/probe.json --limit 20 --max-minutes 30
 ```
 
 ## Tested against

@@ -125,3 +125,21 @@ def test_resolve_all_marks_network_errors_without_crashing():
         raise NetError("429")
     rows = resolve_all([PLUGIN], fetch=boom, workers=1)
     assert rows[0]["npm_status"] == "error-red" and rows[0]["npm"] is None
+
+
+from l2i.__main__ import keep_previous_on_net_error, leaflet_target
+
+
+def test_keep_previous_on_net_error():
+    prev = [{"id": "a", "npm": "x", "npm_status": "ok", "npm_latest": "1.0.0", "leaflet_range": "peer:^1"}]
+    rows = [{"id": "a", "npm": None, "npm_status": "error-red", "error": "429"},
+            {"id": "b", "npm": None, "npm_status": "error-red"}]
+    out = keep_previous_on_net_error(rows, prev)
+    assert out[0]["npm"] == "x" and out[0]["npm_latest"] == "1.0.0" and out[0]["npm_status"] == "ok"
+    assert out[1]["npm_status"] == "error-red"
+
+
+def test_leaflet_target():
+    assert leaflet_target({"latest": "1.9.4", "alpha": "2.0.0-alpha.1", "beta": "2.0.0-beta.6"}) == "2.0.0-beta.6"
+    assert leaflet_target({"latest": "2.0.0", "beta": "2.0.0-beta.6"}) == "2.0.0"
+    assert leaflet_target({"latest": "1.9.4"}) is None

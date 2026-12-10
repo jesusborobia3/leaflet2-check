@@ -94,3 +94,70 @@ def test_real_harness(tmp_path, name, level):
     assert r["level"] == level, r
     if name == "umd-extend":
         assert "extend is not a function" in r["detail"]
+
+
+# --- Pieza 3: versión previa más nueva ---
+from l2i import semver as S
+
+
+@pytest.mark.parametrize("a,b,expected", [
+    ("3.1.0", "3.0.19", True),
+    ("2.0.0-alpha.1", "0.6.1", True),
+    ("1.4.0-beta.0", "2.1.0", False),
+    ("2.0.0", "2.0.0", False),
+    ("2.0.0", "2.0.0-rc.1", True),
+    ("2.0.0-beta.10", "2.0.0-beta.9", True),
+    ("2.0.0-beta.1", "2.0.0-alpha.9", True),
+    ("1.1.12-dev.1", "1.1.11", True),
+    ("x", "1.0.0", False),
+])
+def test_semver_newer(a, b, expected):
+    assert S.newer(a, b) is expected
+
+
+def test_newest_prerelease():
+    assert S.newest_prerelease({"old": "1.0.2", "beta": "3.1.0", "latest": "3.0.19"}, "3.0.19") == "3.1.0"
+    assert S.newest_prerelease({"latest": "2.1.0", "next": "1.4.0-beta.0"}, "2.1.0") is None
+    assert S.newest_prerelease({"latest": "2.0.0", "next": "2.0.0"}, "2.0.0") is None
+    assert S.newest_prerelease({"latest": "1.0.0", "a": "2.0.0-alpha.1", "b": "2.0.0-beta.2"}, "1.0.0") == "2.0.0-beta.2"
+    assert S.newest_prerelease(None, "1.0.0") is None
+
+
+def test_probe_plugin_also_probes_newer_prerelease(tmp_path):
+    seen = []
+
+    def installer(name, version, prefix, env):
+        seen.append(version)
+        return None
+
+    def runner(d, mode, env):
+        ok = seen[-1] == "2.0.0-beta.1"
+        return {"status": "ok", "errors": []} if ok else {"status": "fail", "error": "extend"}
+
+    r = P.probe_plugin({"id": "c/x", "npm": "x", "npm_latest": "1.0.0",
+                        "npm_dist_tags": {"latest": "1.0.0", "next": "2.0.0-beta.1"}},
+                       tmp_path, runner=runner, installer=installer)
+    assert seen == ["1.0.0", "2.0.0-beta.1"]
+    assert r["level"] == "fails" and r["next"] == {"version": "2.0.0-beta.1", "level": "loads", "detail": None}
+    assert P.best_level(r) == "loads"
+
+
+def test_probe_all_reprobes_when_prerelease_changes(tmp_path):
+    rowx = {"id": "c/x", "npm": "x", "npm_latest": "1.0.0", "npm_dist_tags": {"latest": "1.0.0", "next": "2.0.0-beta.2"}}
+    done = {"c/x": {"id": "c/x", "version": "1.0.0", "level": "fails", "next": {"version": "2.0.0-beta.1", "level": "fails"}}}
+    calls = []
+    P.probe_all([rowx], tmp_path, done, runner=lambda d, m, e: {"status": "ok", "errors": []},
+                installer=lambda n, v, p, e: calls.append(v), log=lambda *_: None)
+    assert calls == ["1.0.0", "2.0.0-beta.2"]
+    calls.clear()
+    done2 = {"c/x": {"id": "c/x", "version": "1.0.0", "level": "fails", "next": {"version": "2.0.0-beta.2", "level": "fails"}}}
+    P.probe_all([rowx], tmp_path, done2, installer=lambda n, v, p, e: calls.append(v), log=lambda *_: None)
+    assert calls == []
+
+
+def test_probe_all_stops_at_deadline(tmp_path):
+    t = iter([0, 0, 100, 100])
+    rows = [row("a"), row("b"), row("c")]
+    res = P.probe_all(rows, tmp_path, runner=lambda d, m, e: {"status": "ok", "errors": []},
+                      installer=lambda *a: None, log=lambda *_: None, deadline=50, clock=lambda: next(t))
+    assert sorted(res) == ["cat/a", "cat/b"]

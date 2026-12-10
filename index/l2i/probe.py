@@ -11,7 +11,10 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from pathlib import Path
+
+from .semver import newest_prerelease
 
 PROBE_DIR = Path(__file__).resolve().parent.parent / "probe"
 LEVELS = ("loads", "loads-with-errors", "global-only", "fails", "install-failed", "not-on-npm")
@@ -77,37 +80,61 @@ def classify(esm: dict | None, glob: dict | None) -> dict:
     return {"level": "fails", "detail": err}
 
 
-def probe_plugin(row: dict, work: Path, runner=run_probe, installer=install) -> dict:
-    """Prueba una fila de data/plugins.json. Devuelve el resultado listo para guardar."""
-    base = {"id": row["id"], "npm": row.get("npm"), "version": row.get("npm_latest")}
-    if not row.get("npm") or not row.get("npm_latest"):
-        return {**base, "level": "not-on-npm", "detail": row.get("npm_status")}
+def _probe_version(name: str, version: str, work: Path, runner, installer) -> dict:
+    """Instala name@version y lo carga en los dos modos. Devuelve nivel, detalle y error de cada modo."""
     with tempfile.TemporaryDirectory(dir=work) as home:
         env = clean_env(home)
         prefix = Path(home) / "p"
-        err = installer(row["npm"], row["npm_latest"], prefix, env)
+        err = installer(name, version, prefix, env)
         if err:
-            return {**base, "level": "install-failed", "detail": err}
-        pdir = prefix / "node_modules" / row["npm"]
+            return {"level": "install-failed", "detail": err}
+        pdir = prefix / "node_modules" / name
         esm = runner(pdir, "esm", env)
         glob = None if esm.get("status") == "ok" and not esm.get("errors") else runner(pdir, "global", env)
-    return {**base, **classify(esm, glob), "esm": esm.get("error") or esm.get("status"),
+    return {**classify(esm, glob), "esm": esm.get("error") or esm.get("status"),
             "global": None if glob is None else (glob.get("error") or glob.get("status"))}
 
 
+def probe_plugin(row: dict, work: Path, runner=run_probe, installer=install) -> dict:
+    """Prueba una fila de data/plugins.json: la versión `latest` y, si la hay, una previa más nueva."""
+    base = {"id": row["id"], "npm": row.get("npm"), "version": row.get("npm_latest")}
+    if not row.get("npm") or not row.get("npm_latest"):
+        return {**base, "level": "not-on-npm", "detail": row.get("npm_status")}
+    out = {**base, **_probe_version(row["npm"], row["npm_latest"], work, runner, installer)}
+    nxt = newest_prerelease(row.get("npm_dist_tags"), row["npm_latest"])
+    if nxt:
+        r = _probe_version(row["npm"], nxt, work, runner, installer)
+        out["next"] = {"version": nxt, "level": r["level"], "detail": r.get("detail")}
+    return out
+
+
+def best_level(result: dict) -> str:
+    """El mejor nivel entre `latest` y la previa: lo que puede conseguir hoy quien migra."""
+    levels = [result.get("level")] + ([result["next"]["level"]] if result.get("next") else [])
+    return min(levels, key=lambda l: LEVELS.index(l) if l in LEVELS else len(LEVELS))
+
+
 def probe_all(rows: list[dict], work: Path, done: dict | None = None, limit: int | None = None,
-              runner=run_probe, installer=install, log=print) -> dict:
+              runner=run_probe, installer=install, log=print, deadline: float | None = None,
+              clock=None, on_progress=None) -> dict:
     """Prueba en serie (para no cargar la máquina) y reutiliza los resultados de la misma versión."""
     done = dict(done or {})
     work.mkdir(parents=True, exist_ok=True)
     n = 0
     for row in rows:
         prev = done.get(row["id"])
-        if prev and prev.get("version") == row.get("npm_latest") and prev.get("level") != "install-failed":
+        nxt = newest_prerelease(row.get("npm_dist_tags"), row.get("npm_latest"))
+        if (prev and prev.get("version") == row.get("npm_latest") and prev.get("level") != "install-failed"
+                and (prev.get("next") or {}).get("version") == nxt):
             continue
         if limit is not None and n >= limit:
+            break
+        if deadline is not None and (clock or time.monotonic)() >= deadline:
+            log("límite de tiempo: lo que falta queda para la próxima pasada")
             break
         done[row["id"]] = probe_plugin(row, work, runner, installer)
         n += 1
         log(f"{row['id']}: {done[row['id']]['level']}")
+        if on_progress and n % 20 == 0:
+            on_progress(done)
     return done

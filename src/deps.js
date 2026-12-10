@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 const { MIGRATION_URL } = require('./rules');
 
-// Packages MIGRATION.md names explicitly. The full plugin readiness table comes from data/plugins.json (later).
+// Packages MIGRATION.md names explicitly. Every other plugin comes from the load test in index/data/probe.json.
 const KNOWN = {
   '@types/leaflet': { severity: 'warning', section: '10-typescript', message: 'Leaflet 2 ships its own types; uninstall @types/leaflet.' },
   'leaflet-defaulticon-compatibility': { severity: 'error', section: '5-delete-your-default-marker-icon-workaround', message: 'Not needed and breaks on 2.0: the default marker is an inline SVG. Remove it.' },
@@ -44,7 +44,41 @@ function admitsV2Prerelease(range) {
   return range.split('||').some((p) => /2\.\d+\.\d+-/.test(p) || /^\s*(\*|next)\s*$/.test(p));
 }
 
-function checkPackageJson(file, rel) {
+const DEFAULT_INDEX = path.join(__dirname, '..', 'index', 'data', 'probe.json');
+const INDEX_URL = 'https://jesusborobia3.github.io/leaflet2-check/';
+
+function loadIndex(file = DEFAULT_INDEX) {
+  if (!file || !fs.existsSync(file)) return null;
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const byNpm = {};
+  for (const r of Object.values(data.results || {})) if (r.npm) byNpm[r.npm] = r;
+  return { leaflet: data.leaflet, byNpm };
+}
+
+const WHY = {
+  fails: 'does not load on Leaflet %L',
+  'global-only': 'only loads on Leaflet %L when window.L is set, not when imported as a module',
+  'loads-with-errors': 'loads on Leaflet %L but logs errors',
+};
+
+// One finding per dependency that the load test says will break. "loads" gives nothing.
+function pluginFinding(name, r, leaflet, rel, line) {
+  const why = WHY[r.level];
+  const next = r.next && r.next.level === 'loads' ? r.next : null;
+  if (!why) return null;
+  let msg = `${name}@${r.version} ${why.replace('%L', leaflet)}`;
+  if (r.detail) msg += ` (${r.detail})`;
+  msg += '.';
+  if (next) msg += ` Its prerelease ${name}@${next.version} loads.`;
+  else if (r.next) msg += ` Its prerelease ${r.next.version} does not load either.`;
+  msg += ' This is a load test, not a functional one.';
+  const severity = r.level === 'fails' && !next ? 'error' : 'warning';
+  const f = { file: rel, line, column: 1, rule: 'plugin', severity, message: msg, fix: next ? `"${name}": "${next.version}"` : '',
+    section: '', url: `${INDEX_URL}#${encodeURIComponent(r.id)}`, source: '' };
+  return f;
+}
+
+function checkPackageJson(file, rel, index = null) {
   const text = fs.readFileSync(file, 'utf8');
   let pkg;
   try { pkg = JSON.parse(text); } catch { return []; }
@@ -57,6 +91,13 @@ function checkPackageJson(file, rel) {
       const f = finding(rel, info.severity, `${name}: ${info.message}`, info.section, 'dependency');
       f.line = lineOfKey(text, name);
       out.push(f);
+    }
+  }
+  if (index) {
+    for (const name of Object.keys(all).sort()) {
+      if (KNOWN[name] || name === 'leaflet' || !index.byNpm[name]) continue;
+      const f = pluginFinding(name, index.byNpm[name], index.leaflet, rel, lineOfKey(text, name));
+      if (f) out.push(f);
     }
   }
   const peer = pkg.peerDependencies && pkg.peerDependencies.leaflet;
@@ -75,13 +116,13 @@ function checkPackageJson(file, rel) {
   return out;
 }
 
-function checkDeps(root) {
+function checkDeps(root, { index = loadIndex() } = {}) {
   const out = [];
   const st = fs.statSync(root);
   const dir = st.isDirectory() ? root : path.dirname(root);
   const pj = path.join(dir, 'package.json');
-  if (fs.existsSync(pj)) out.push(...checkPackageJson(pj, 'package.json'));
+  if (fs.existsSync(pj)) out.push(...checkPackageJson(pj, 'package.json', index));
   return out;
 }
 
-module.exports = { checkDeps, checkPackageJson, admitsV2, admitsV2Prerelease, KNOWN };
+module.exports = { checkDeps, checkPackageJson, admitsV2, admitsV2Prerelease, loadIndex, pluginFinding, KNOWN, DEFAULT_INDEX };
