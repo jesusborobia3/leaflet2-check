@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '17 4 * * 1'
   workflow_dispatch:
+  # The first full run starts with the push that creates the repo (and whenever this file changes),
+  # because the token used to publish cannot trigger workflow_dispatch.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weekly.yml']
 permissions:
   contents: write
 concurrency:
