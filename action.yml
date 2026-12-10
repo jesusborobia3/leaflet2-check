@@ -1,0 +1,27 @@
+name: Leaflet 2 migration check
+description: Annotates Leaflet 1.x code that breaks, or silently changes, on Leaflet 2.0, with a link to the migration guide.
+branding:
+  icon: map
+  color: green
+inputs:
+  path:
+    description: Directory or file to scan
+    default: .
+  fail-on:
+    description: error, warning, silent or none
+    default: none
+  silent:
+    description: Also report behaviour changes that give no error (true/false)
+    default: 'true'
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        L2C_PATH: ${{ inputs.path }}
+        L2C_FAIL_ON: ${{ inputs.fail-on }}
+        L2C_SILENT: ${{ inputs.silent }}
+      run: |
+        args=("$L2C_PATH" --format github --fail-on "$L2C_FAIL_ON")
+        if [ "$L2C_SILENT" = "false" ]; then args+=(--no-silent); fi
+        node "$GITHUB_ACTION_PATH/bin/leaflet2-check.js" "${args[@]}"

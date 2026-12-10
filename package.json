@@ -1,0 +1,12 @@
+{
+  "name": "leaflet2-check",
+  "version": "0.1.0",
+  "description": "Find Leaflet 1.x code that breaks, or silently changes, on Leaflet 2.0. Each finding links to the official migration guide.",
+  "bin": { "leaflet2-check": "bin/leaflet2-check.js" },
+  "main": "src/scan.js",
+  "files": ["bin", "src", "action.yml", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["leaflet", "leaflet2", "migration", "upgrade", "lint", "github-action"],
+  "license": "MIT"
+}

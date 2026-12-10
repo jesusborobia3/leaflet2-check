@@ -1,0 +1,67 @@
+# leaflet2-check
+
+Finds Leaflet 1.x code that breaks, or quietly behaves differently, on Leaflet 2.0. Every finding points to the section of Leaflet's own [MIGRATION.md](https://github.com/Leaflet/Leaflet/blob/main/MIGRATION.md) that explains the change.
+
+Most of the 2.0 changes are loud: the removed API throws or logs an error once you run the app. Some aren't. The guide marks those as **Silent** (a `setView(c, z, true)` that no longer resets the view, `body.leaflet-dragging` CSS that never matches again, `rotationAngle` doing nothing). This tool lists both kinds before you start, including the ones in code paths you rarely run.
+
+No dependencies. Node 18 or later.
+
+```sh
+npx github:jesusborobia3/leaflet2-check            # scan the current directory
+npx github:jesusborobia3/leaflet2-check src --no-silent
+npx github:jesusborobia3/leaflet2-check . --format json > leaflet2.json
+```
+
+```
+src/map.js
+  13:13  error    Factory L.map() was removed.
+           -> new LeafletMap(...)
+           https://github.com/Leaflet/Leaflet/blob/main/MIGRATION.md#2-replace-factory-functions-with-new
+  20:6   error    Leaflet 2 renamed the 'mouseover' event; listening to it logs an error and the listener never runs.
+           -> 'pointerover' (note: pointer events also fire for touch and pen)
+  40:4   silent   setView(center, zoom, true) no longer forces a view reset (silent).
+           -> setView(center, zoom, {reset: true})
+```
+
+## GitHub Action
+
+```yaml
+- uses: actions/checkout@v4
+- uses: jesusborobia3/leaflet2-check@v0
+  with:
+    path: .          # default
+    fail-on: none    # error | warning | silent | none (default: none, annotations only)
+    silent: true     # also report changes that give no error
+```
+
+Each finding shows up as an annotation on the line, so a PR that bumps `leaflet` to 2.x shows what is left to change.
+
+## What it checks
+
+| Severity | Meaning |
+|---|---|
+| `error` | Leaflet 2 throws or logs an error here |
+| `warning` | Still works through a deprecated alias (`touchZoom`, `bubblingMouseEvents`), or a peer range that blocks the betas |
+| `silent` | No error, but the behaviour changed: check it by hand |
+
+Covered so far, by MIGRATION.md section: default and deep imports, classic `<script>` tags, `L.noConflict` (1); every lowercase factory, including `L.control.layers` and `L.tileLayer.wms` (2); nested class names like `L.Control.Zoom` and `L.CRS.Simple` (3); `mouse*` and `keypress` event names, renamed pointer methods (4); the default-icon workaround and `rotationAngle` (5); `prototype.options` (6); `extend()` and `initialize()` (7); removed `Util`, `DomUtil`, `DomEvent`, `Browser` helpers and globals (8); `preferCanvas`, radius as second argument of a circle, `setView(..., true)`, `body.leaflet-dragging`, the layers-control `<section>`, `detectRetina`, `tooltipAnchor`, `instanceof Layer` (9); TypeScript type renames and `@types/leaflet` (10); `peerDependencies` for plugins (11); removed internals (13). In `package.json` it also flags `leaflet-defaulticon-compatibility` and `leaflet-rotatedmarker`, which the guide names.
+
+It is a pattern scanner, not a type checker:
+
+- Comments and ordinary string literals are ignored (import paths and event names are read inside strings on purpose).
+- Files that never mention Leaflet are skipped, so `$(el).on('mouseover')` in an unrelated file is not reported.
+- Code written to run on both versions, as in MIGRATION.md section 11, is not reported: a `??` fallback on the same line (`L.ZoomControl ?? L.Control.Zoom`) or a Leaflet version check in the five lines above.
+- `node_modules`, `dist`, `build`, `vendor` and `*.min.js` are skipped. Pass a file directly to scan a bundled plugin.
+
+Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A rule that is wrong or missing is a bug: please open an issue with the line of code.
+
+## Tested against
+
+- `leaflet.markercluster@2.0.0-beta.1` and `leaflet.heat@1.0.0`, which support 1.x and 2.0: 0 errors (one silent note on `instanceof L.Layer`).
+- `leaflet-draw@1.0.4` (`dist/leaflet.draw-src.js`): 148 errors, mostly `extend`, `initialize`, `DomUtil` helpers and mouse events.
+
+## Not affiliated
+
+This is not an official Leaflet project. The migration guide is the reference; this only helps you find the places it talks about.
+
+MIT licence.
