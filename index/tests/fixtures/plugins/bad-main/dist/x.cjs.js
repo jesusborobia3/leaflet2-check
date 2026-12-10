@@ -1,0 +1,1 @@
+const L=require('leaflet');

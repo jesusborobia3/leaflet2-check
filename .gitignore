@@ -1,2 +1,7 @@
 node_modules/
 *.tgz
+__pycache__/
+.pytest_cache/
+index/.cache/
+index/probe/node_modules/
+index/probe/package-lock.json

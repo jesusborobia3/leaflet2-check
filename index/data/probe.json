@@ -1,0 +1,255 @@
+{
+ "leaflet": "2.0.0-beta.6",
+ "results": {
+  "area-selection/bopenleafletareaselection": {
+   "id": "area-selection/bopenleafletareaselection",
+   "npm": "@bopen/leaflet-area-selection",
+   "version": "0.7.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'mobile')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'mobile')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'mobile')"
+  },
+  "area-selection/l-control-linestringselect": {
+   "id": "area-selection/l-control-linestringselect",
+   "npm": "leaflet-linestring-select",
+   "version": "1.1.1",
+   "level": "fails",
+   "detail": "TypeError: L.CircleMarker.extend is not a function",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "global": "TypeError: L.CircleMarker.extend is not a function"
+  },
+  "area-selection/leaflet-areaselect": {
+   "id": "area-selection/leaflet-areaselect",
+   "npm": "@jonatanheyman/leaflet-areaselect",
+   "version": "1.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "area-selection/leaflet-geojson-selector": {
+   "id": "area-selection/leaflet-geojson-selector",
+   "npm": "leaflet-geojson-selector",
+   "version": "0.5.5",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "area-selection/leaflet-selectareafeature": {
+   "id": "area-selection/leaflet-selectareafeature",
+   "npm": "leaflet-selectareafeature",
+   "version": "0.1.5",
+   "level": "fails",
+   "detail": "TypeError: L2.Handler.extend is not a function",
+   "esm": "TypeError: L2.Handler.extend is not a function",
+   "global": "TypeError: L2.Handler.extend is not a function"
+  },
+  "area-selection/leafletlasso": {
+   "id": "area-selection/leafletlasso",
+   "npm": "leaflet-lasso",
+   "version": "2.2.13",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "area-selection/leafletselectpolygons": {
+   "id": "area-selection/leafletselectpolygons",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "area-selection/leafletshades": {
+   "id": "area-selection/leafletshades",
+   "npm": "leaflet-shades",
+   "version": "0.1.4",
+   "level": "fails",
+   "detail": "TypeError: L2.Evented.extend is not a function",
+   "esm": "TypeError: L2.Evented.extend is not a function",
+   "global": "TypeError: L2.Evented.extend is not a function"
+  },
+  "basemap-providers/azure-maps-leaflet-plugin": {
+   "id": "basemap-providers/azure-maps-leaflet-plugin",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "basemap-providers/bing-maps-layer": {
+   "id": "basemap-providers/bing-maps-layer",
+   "npm": "leaflet-bing-layer",
+   "version": "3.3.1",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "TypeError: L.TileLayer.extend is not a function",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "basemap-providers/esri-leaflet": {
+   "id": "basemap-providers/esri-leaflet",
+   "npm": "esri-leaflet",
+   "version": "3.0.19",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet3.Class.extend is not a function",
+   "esm": "TypeError: import_leaflet3.Class.extend is not a function",
+   "global": "TypeError: import_leaflet3.Class.extend is not a function"
+  },
+  "basemap-providers/l-gridlayer-googlemutant": {
+   "id": "basemap-providers/l-gridlayer-googlemutant",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "error-red"
+  },
+  "basemap-providers/l-mapkitmutant": {
+   "id": "basemap-providers/l-mapkitmutant",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "error-red"
+  },
+  "basemap-providers/l-tilelayer-here": {
+   "id": "basemap-providers/l-tilelayer-here",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "error-red"
+  },
+  "basemap-providers/l-tilelayer-kartverket": {
+   "id": "basemap-providers/l-tilelayer-kartverket",
+   "npm": "tilelayer-kartverket",
+   "version": "2.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "basemap-providers/leaflet-chinesetmsproviders": {
+   "id": "basemap-providers/leaflet-chinesetmsproviders",
+   "npm": "leaflet.chinatmsproviders",
+   "version": "3.0.6",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "basemap-providers/leaflet-gibs": {
+   "id": "basemap-providers/leaflet-gibs",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "basemap-providers/leaflet-tilelayer-here": {
+   "id": "basemap-providers/leaflet-tilelayer-here",
+   "npm": "leaflet-tilelayer-here",
+   "version": "2.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "basemap-providers/leaflet-tilelayer-hongkong": {
+   "id": "basemap-providers/leaflet-tilelayer-hongkong",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "basemap-providers/leaflet-tilelayer-swiss": {
+   "id": "basemap-providers/leaflet-tilelayer-swiss",
+   "npm": "leaflet-tilelayer-swiss",
+   "version": "2.4.0",
+   "level": "fails",
+   "detail": "TypeError: a.default.TileLayer.extend is not a function",
+   "esm": "TypeError: a.default.TileLayer.extend is not a function",
+   "global": "TypeError: a.default.TileLayer.extend is not a function"
+  },
+  "basemap-providers/leaflet2gis": {
+   "id": "basemap-providers/leaflet2gis",
+   "npm": "leaflet-2gis",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "basemap-providers/leafletproviders": {
+   "id": "basemap-providers/leafletproviders",
+   "npm": "leaflet-providers",
+   "version": "4.0.0",
+   "level": "fails",
+   "detail": "TypeError: L2.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L2.TileLayer.extend is not a function"
+  },
+  "basemap-providers/polarmap-js": {
+   "id": "basemap-providers/polarmap-js",
+   "npm": "polarmap",
+   "version": "1.2.1",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "buttons-menus/l-cascadebuttons": {
+   "id": "buttons-menus/l-cascadebuttons",
+   "npm": "leaflet-cascade-buttons",
+   "version": "1.0.10",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "buttons-menus/l-credits": {
+   "id": "buttons-menus/l-credits",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "buttons-menus/l-easybutton": {
+   "id": "buttons-menus/l-easybutton",
+   "npm": "leaflet-easybutton",
+   "version": "2.4.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "buttons-menus/leaflet-bootstrap-dropdowns": {
+   "id": "buttons-menus/leaflet-bootstrap-dropdowns",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "buttons-menus/leaflet-burgermenu": {
+   "id": "buttons-menus/leaflet-burgermenu",
+   "npm": "leaflet-burgermenu",
+   "version": "1.0.3",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "buttons-menus/leaflet-contextmenu": {
+   "id": "buttons-menus/leaflet-contextmenu",
+   "npm": "leaflet-contextmenu",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'msPointer')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'msPointer')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'msPointer')"
+  },
+  "buttons-menus/leaflet-control-custom": {
+   "id": "buttons-menus/leaflet-control-custom",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  }
+ }
+}

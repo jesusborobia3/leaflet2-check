@@ -1,0 +1,11 @@
+{
+  "name": "leaflet2-plugin-probe",
+  "private": true,
+  "type": "module",
+  "description": "Harness that loads Leaflet plugins against Leaflet 2 in jsdom.",
+  "dependencies": {
+    "esbuild": "0.24.2",
+    "jsdom": "24.1.3",
+    "leaflet": "2.0.0-beta.6"
+  }
+}

@@ -55,6 +55,21 @@ It is a pattern scanner, not a type checker:
 
 Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A rule that is wrong or missing is a bug: please open an issue with the line of code.
 
+## Plugin index (work in progress)
+
+`index/` tests the plugins from the [official Leaflet plugin list](https://leafletjs.com/plugins.html) against Leaflet 2. The list has a `compatible-v2` field, but the authors fill it in themselves and nobody checks it. For each plugin on npm, the index:
+
+1. installs the latest version (`--ignore-scripts`, with an empty environment),
+2. bundles it with esbuild the way an app would (`browser` > `module` > `main`, with `leaflet` external),
+3. loads it in jsdom next to Leaflet 2, first as an ES module with no global `L` and then with `window.L` (what `dist/leaflet-global.js` gives you).
+
+Each plugin gets one level: `loads`, `loads-with-errors`, `global-only`, `fails` (with the first error), `install-failed` or `not-on-npm`. "Loads" means the file runs without throwing. It does not mean every feature works.
+
+```sh
+cd index/probe && npm install && cd ..
+python3 -m l2i probe data/plugins.json data/probe.json --limit 20
+```
+
 ## Tested against
 
 - `leaflet.markercluster@2.0.0-beta.1` and `leaflet.heat@1.0.0`, which support 1.x and 2.0: 0 errors (one silent note on `instanceof L.Layer`).
