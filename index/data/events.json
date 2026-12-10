@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "date": "2026-12-10",
+  "id": "basemap-providers/esri-leaflet",
+  "name": "Esri Leaflet",
+  "kind": "changed",
+  "from": "fails",
+  "to": "fails",
+  "version": "3.0.19",
+  "next_from": null,
+  "next_to": "fails",
+  "next_version": "3.1.0",
+  "leaflet_from": "2.0.0-beta.6",
+  "leaflet": "2.0.0-beta.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "basemap-providers/l-gridlayer-googlemutant",
+  "name": "L.GridLayer.GoogleMutant",
+  "kind": "changed",
+  "from": "not-on-npm",
+  "to": "global-only",
+  "version": "0.16.0",
+  "next_from": null,
+  "next_to": null,
+  "next_version": null,
+  "leaflet_from": "2.0.0-beta.6",
+  "leaflet": "2.0.0-beta.6"
+ },
+ {
+  "date": "2026-12-10",
+  "id": "basemap-providers/l-mapkitmutant",
+  "name": "L.MapkitMutant",
+  "kind": "changed",
+  "from": "not-on-npm",
+  "to": "fails",
+  "version": "0.3.2",
+  "next_from": null,
+  "next_to": null,
+  "next_version": null,
+  "leaflet_from": "2.0.0-beta.6",
+  "leaflet": "2.0.0-beta.6"
+ }
+]

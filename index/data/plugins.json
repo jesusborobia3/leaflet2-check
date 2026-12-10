@@ -207,9 +207,15 @@
   "description": "Displays Google maps (with minimal artifacts thanks to a <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver\">DOM mutation observer</a> technique).",
   "id": "basemap-providers/l-gridlayer-googlemutant",
   "category": "basemap-providers",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.gridlayer.googlemutant/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.gridlayer.googlemutant",
+  "npm_status": "ok",
+  "npm_latest": "0.16.0",
+  "npm_published": "2025-12-05",
+  "npm_dist_tags": {
+   "latest": "0.16.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "L.MapkitMutant",
@@ -220,9 +226,15 @@
   "description": "Displays Apple's MapkitJS basemaps.",
   "id": "basemap-providers/l-mapkitmutant",
   "category": "basemap-providers",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.mapkitmutant/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.mapkitmutant",
+  "npm_status": "ok-sin-repo",
+  "npm_latest": "0.3.2",
+  "npm_published": "2020-12-27",
+  "npm_dist_tags": {
+   "latest": "0.3.2"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "L.TileLayer.HERE",
@@ -234,8 +246,7 @@
   "id": "basemap-providers/l-tilelayer-here",
   "category": "basemap-providers",
   "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.tilelayer.here/-/raw/HEAD/package.json: HTTP 429"
+  "npm_status": "sin-package-json"
  },
  {
   "name": "L.TileLayer.Kartverket",
@@ -1396,9 +1407,15 @@
   "description": "Embed a [Gleo](https://ivansanchez.gitlab.io/gleo/) renderer as a Leaflet layer. Gleo is a general-purpose object-oriented WebGL cartographic rendering library.",
   "id": "dataviz/leaflet-gleo",
   "category": "dataviz",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.gleo/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.gleo",
+  "npm_status": "ok",
+  "npm_latest": "0.3.0",
+  "npm_published": "2026-04-03",
+  "npm_dist_tags": {
+   "latest": "0.3.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "Leaflet.glify.layer",
@@ -2834,9 +2851,15 @@
   "description": "An implementation of the <a href=\"https://en.wikipedia.org/wiki/Maidenhead_Locator_System\">Maidenhead Locator System grid</a>.",
   "id": "grids-boundaries/leaflet-maidenhead",
   "category": "grids-boundaries",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.maidenhead/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.maidenhead",
+  "npm_status": "ok-sin-repo",
+  "npm_latest": "1.1.0",
+  "npm_published": "2024-01-15",
+  "npm_dist_tags": {
+   "latest": "1.1.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "Leaflet.PolarGraticule",
@@ -3752,8 +3775,7 @@
   "id": "lines-shapes/leaflet-polyline-arrugator",
   "category": "lines-shapes",
   "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.polyline.arrugator/-/raw/HEAD/package.json: HTTP 429"
+  "npm_status": "sin-package-json"
  },
  {
   "name": "Leaflet Polyline Offset",
@@ -4407,9 +4429,15 @@
   "description": "Display thousands of markers with custom WebGL shaders, optionally animated.",
   "id": "markers-icons/leaflet-glmarkers",
   "category": "markers-icons",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.glmarkers/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.glmarkers",
+  "npm_status": "ok",
+  "npm_latest": "1.1.0",
+  "npm_published": "2021-07-28",
+  "npm_dist_tags": {
+   "latest": "1.1.0"
+  },
+  "leaflet_range": "peerDependencies:^1.0.3",
+  "deprecated": false
  },
  {
   "name": "Leaflet.Icon.Glyph",
@@ -4545,9 +4573,15 @@
   "description": "Displays markers when wrapping around the globe, once every 360 degrees of longitude.",
   "id": "markers-icons/leaflet-repeatedmarkers",
   "category": "markers-icons",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.repeatedmarkers/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.repeatedmarkers",
+  "npm_status": "ok",
+  "npm_latest": "0.1.1",
+  "npm_published": "2018-12-19",
+  "npm_dist_tags": {
+   "latest": "0.1.1"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "Leaflet Rotated Marker",
@@ -5256,9 +5290,15 @@
   "description": "Avoid unwanted scroll capture using hover-to-activate or click-to-activate.",
   "id": "navigation/leaflet-freezy",
   "category": "navigation",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/mrubli/leaflet-freezy/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "@mrubli/leaflet-freezy",
+  "npm_status": "ok",
+  "npm_latest": "0.0.3",
+  "npm_published": "2023-12-18",
+  "npm_dist_tags": {
+   "latest": "0.0.3"
+  },
+  "leaflet_range": "peerDependencies:^1.0.0",
+  "deprecated": false
  },
  {
   "name": "leaflet.fullscreen",
@@ -5598,9 +5638,15 @@
   "description": "Smoothly move (slide) markers to a new location.",
   "id": "overlay-animations/leaflet-marker-slideto",
   "category": "overlay-animations",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.marker.slideto/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.marker.slideto",
+  "npm_status": "ok",
+  "npm_latest": "0.3.0",
+  "npm_published": "2022-01-04",
+  "npm_dist_tags": {
+   "latest": "0.3.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "Leaflet.MarkerPlayer",
@@ -5681,8 +5727,8 @@
   "id": "overlay-animations/leaflet-path-dashflow",
   "category": "overlay-animations",
   "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.path.dashflow/-/raw/HEAD/package.json: HTTP 429"
+  "npm_status": "no-publicado",
+  "pkg_name": "leaflet.path.dashflow"
  },
  {
   "name": "Leaflet.Polyline.SnakeAnim",
@@ -6329,9 +6375,15 @@
   "description": "A client for the (untiled) [OGC API Maps](https://ogcapi.ogc.org/maps/) draft specification.",
   "id": "raster-formats/leaflet-imageoverlay-ogcapi",
   "category": "raster-formats",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.imageoverlay.ogcapi/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet-imageoverlay-ogcapi",
+  "npm_status": "ok-sin-repo",
+  "npm_latest": "0.2.0",
+  "npm_published": "2022-11-29",
+  "npm_dist_tags": {
+   "latest": "0.2.0"
+  },
+  "leaflet_range": "dependencies:^1.0.0",
+  "deprecated": false
  },
  {
   "name": "Leaflet.TileLayer.MBTiles",
@@ -6342,9 +6394,15 @@
   "description": "Loads <a href=\"https://github.com/mapbox/mbtiles-spec\"><code>.mbtiles</code></a> tilesets.",
   "id": "raster-formats/leaflet-tilelayer-mbtiles",
   "category": "raster-formats",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.tilelayer.mbtiles/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "Leaflet.TileLayer.MBTiles",
+  "npm_status": "ok",
+  "npm_latest": "1.0.0",
+  "npm_published": "2016-11-16",
+  "npm_dist_tags": {
+   "latest": "1.0.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "leaflet.TileLayer.WMTS",
@@ -6802,9 +6860,15 @@
   "description": "Spawn toast notifications inside your map",
   "id": "sidebars-panels/leaflet-notifications",
   "category": "sidebars-panels",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/manuel.richter95/leaflet.notifications/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet-notifications",
+  "npm_status": "ok",
+  "npm_latest": "1.0.7",
+  "npm_published": "2021-07-10",
+  "npm_dist_tags": {
+   "latest": "1.0.7"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "leaflet-sidepanel",
@@ -7295,9 +7359,15 @@
   "description": "Displays reprojected ImageOverlays, given four control points and a proj4js projection function.",
   "id": "tile-image-display/leaflet-imageoverlay-arrugator",
   "category": "tile-image-display",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.imageoverlay.arrugator/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.imageoverlay.arrugator",
+  "npm_status": "ok-sin-repo",
+  "npm_latest": "1.4.0",
+  "npm_published": "2023-11-21",
+  "npm_dist_tags": {
+   "latest": "1.4.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "Leaflet.ImageOverlay.Rotate",
@@ -7441,9 +7511,15 @@
   "description": "Applies custom WebGL shaders to each tile in a tilelayer.",
   "id": "tile-image-display/leaflet-tilelayer-gl",
   "category": "tile-image-display",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.tilelayer.gl/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.tilelayer.gl",
+  "npm_status": "ok",
+  "npm_latest": "2.4.1",
+  "npm_published": "2020-06-04",
+  "npm_dist_tags": {
+   "latest": "2.4.1"
+  },
+  "leaflet_range": "peerDependencies:^1.0.3",
+  "deprecated": false
  },
  {
   "name": "Leaflet.TileLayer.GLOperations",
@@ -7611,9 +7687,15 @@
   "description": "Fades out grid layers and tile layers when they are removed, making basemap changes smoother.",
   "id": "tile-load/leaflet-gridlayer-fadeout",
   "category": "tile-load",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/ivansanchez/leaflet.gridlayer.fadeout/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet.gridlayer.fadeout",
+  "npm_status": "ok",
+  "npm_latest": "0.1.0",
+  "npm_published": "2016-09-05",
+  "npm_dist_tags": {
+   "latest": "0.1.0"
+  },
+  "leaflet_range": null,
+  "deprecated": false
  },
  {
   "name": "leaflet.offline",
@@ -8045,9 +8127,15 @@
   "description": "Displays vector tiles. Similar to <a href=\"https://github.com/Leaflet/Leaflet.VectorGrid\">Leaflet.VectorGrid</a>, but a single style can apply to all layers, without knowing their names in advance.",
   "id": "vector-tiles/leaflet-vectortilelayer",
   "category": "vector-tiles",
-  "npm": null,
-  "npm_status": "error-red",
-  "error": "https://gitlab.com/jkuebart/leaflet.vectortilelayer/-/raw/HEAD/package.json: HTTP 429"
+  "npm": "leaflet-vector-tile-layer",
+  "npm_status": "ok",
+  "npm_latest": "0.17.1",
+  "npm_published": "2026-10-24",
+  "npm_dist_tags": {
+   "latest": "0.17.1"
+  },
+  "leaflet_range": "peerDependencies:^1.0.0",
+  "deprecated": false
  },
  {
   "name": "leaflet-geojson-vt",

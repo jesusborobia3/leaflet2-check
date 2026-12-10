@@ -94,21 +94,30 @@
    "level": "fails",
    "detail": "TypeError: import_leaflet3.Class.extend is not a function",
    "esm": "TypeError: import_leaflet3.Class.extend is not a function",
-   "global": "TypeError: import_leaflet3.Class.extend is not a function"
+   "global": "TypeError: import_leaflet3.Class.extend is not a function",
+   "next": {
+    "version": "3.1.0",
+    "level": "fails",
+    "detail": "TypeError: import_leaflet3.Class.extend is not a function"
+   }
   },
   "basemap-providers/l-gridlayer-googlemutant": {
    "id": "basemap-providers/l-gridlayer-googlemutant",
-   "npm": null,
-   "version": null,
-   "level": "not-on-npm",
-   "detail": "error-red"
+   "npm": "leaflet.gridlayer.googlemutant",
+   "version": "0.16.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
   },
   "basemap-providers/l-mapkitmutant": {
    "id": "basemap-providers/l-mapkitmutant",
-   "npm": null,
-   "version": null,
-   "level": "not-on-npm",
-   "detail": "error-red"
+   "npm": "leaflet.mapkitmutant",
+   "version": "0.3.2",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Layer.extend is not a function"
   },
   "basemap-providers/l-tilelayer-here": {
    "id": "basemap-providers/l-tilelayer-here",
@@ -250,6 +259,3826 @@
    "version": null,
    "level": "not-on-npm",
    "detail": "sin-package-json"
+  },
+  "buttons-menus/leaflet-control-select": {
+   "id": "buttons-menus/leaflet-control-select",
+   "npm": "leaflet.control.select",
+   "version": "0.2.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.control.select\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.control.select\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.control.select\""
+  },
+  "buttons-menus/leaflet-countryselect": {
+   "id": "buttons-menus/leaflet-countryselect",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "buttons-menus/leaflet-edit-osm": {
+   "id": "buttons-menus/leaflet-edit-osm",
+   "npm": "@raruto/leaflet-edit-osm",
+   "version": "0.2.3",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "buttons-menus/leaflet-editinosm": {
+   "id": "buttons-menus/leaflet-editinosm",
+   "npm": "leaflet-editinosm",
+   "version": "0.2.3",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "buttons-menus/leaflet-pegman": {
+   "id": "buttons-menus/leaflet-pegman",
+   "npm": "leaflet-pegman",
+   "version": "0.3.4",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "buttons-menus/leaflet-slider": {
+   "id": "buttons-menus/leaflet-slider",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "buttons-menus/leaflet-toolbar": {
+   "id": "buttons-menus/leaflet-toolbar",
+   "npm": "leaflet-toolbar",
+   "version": "0.4.0-alpha.2",
+   "level": "fails",
+   "detail": "TypeError: (L.Layer || L.Class).extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: (L.Layer || L.Class).extend is not a function"
+  },
+  "buttons-menus/leaflet-ui": {
+   "id": "buttons-menus/leaflet-ui",
+   "npm": "leaflet-ui",
+   "version": "0.8.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.fullscreen/dist/Control.FullScreen.umd.js\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.fullscreen/dist/Control.FullScreen.umd.js\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.fullscreen/dist/Control.FullScreen.umd.js\""
+  },
+  "clustering-decluttering/leaflet-conditionallayer": {
+   "id": "clustering-decluttering/leaflet-conditionallayer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "clustering-decluttering/leaflet-deflate": {
+   "id": "clustering-decluttering/leaflet-deflate",
+   "npm": "Leaflet.Deflate",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.FeatureGroup.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.FeatureGroup.extend is not a function"
+  },
+  "clustering-decluttering/leaflet-donutcluster": {
+   "id": "clustering-decluttering/leaflet-donutcluster",
+   "npm": "@kalisio/leaflet.donutcluster",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot add property DonutCluster, object is not extensible",
+   "esm": "TypeError: Cannot add property DonutCluster, object is not extensible",
+   "global": "TypeError: Cannot add property DonutCluster, object is not extensible"
+  },
+  "clustering-decluttering/leaflet-featuregroup-subgroup": {
+   "id": "clustering-decluttering/leaflet-featuregroup-subgroup",
+   "npm": "leaflet.featuregroup.subgroup",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: e.FeatureGroup.extend is not a function",
+   "esm": "TypeError: e.FeatureGroup.extend is not a function",
+   "global": "TypeError: e.FeatureGroup.extend is not a function"
+  },
+  "clustering-decluttering/leaflet-inflatable-markers-group": {
+   "id": "clustering-decluttering/leaflet-inflatable-markers-group",
+   "npm": "@meteo-concept/leaflet-inflatable-markers-group",
+   "version": "1.6.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "clustering-decluttering/leaflet-layergroup-conditional": {
+   "id": "clustering-decluttering/leaflet-layergroup-conditional",
+   "npm": "leaflet-layergroup-conditional",
+   "version": "2.0.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not read from file: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmp7jspjy1j/p/node_modules/leaflet-layergroup-conditional/Leaflet.LayerGroup.Conditional.js",
+   "esm": "Error: bundle: Could not read from file: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmp7jspjy1j/p/node_modules/leaflet-layergroup-conditional/Leaflet.LayerGroup.Conditional.js",
+   "global": "Error: bundle: Could not read from file: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmp7jspjy1j/p/node_modules/leaflet-layergroup-conditional/Leaflet.LayerGroup.Conditional.js"
+  },
+  "clustering-decluttering/leaflet-markercluster": {
+   "id": "clustering-decluttering/leaflet-markercluster",
+   "npm": "leaflet.markercluster",
+   "version": "2.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "clustering-decluttering/leaflettooltiplayout": {
+   "id": "clustering-decluttering/leaflettooltiplayout",
+   "npm": "leaflet-tooltip-layout",
+   "version": "0.1.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "clustering-decluttering/overlapping-marker-spiderfier": {
+   "id": "clustering-decluttering/overlapping-marker-spiderfier",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "clustering-decluttering/prunecluster": {
+   "id": "clustering-decluttering/prunecluster",
+   "npm": "@sintef/prune-cluster",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function"
+  },
+  "cms-app-integrations/abp-usermap-mybb": {
+   "id": "cms-app-integrations/abp-usermap-mybb",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/ha-map-card": {
+   "id": "cms-app-integrations/ha-map-card",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "cms-app-integrations/joomla-leafletmap": {
+   "id": "cms-app-integrations/joomla-leafletmap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "cms-app-integrations/leaflet-choropleth-for-drupal": {
+   "id": "cms-app-integrations/leaflet-choropleth-for-drupal",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/leaflet-for-drupal": {
+   "id": "cms-app-integrations/leaflet-for-drupal",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/map-block-leaflet": {
+   "id": "cms-app-integrations/map-block-leaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/mapbbcoderelated-leaflet-plugins": {
+   "id": "cms-app-integrations/mapbbcoderelated-leaflet-plugins",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/maps-marker-pro": {
+   "id": "cms-app-integrations/maps-marker-pro",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/qgis-trackprofile2web": {
+   "id": "cms-app-integrations/qgis-trackprofile2web",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "cms-app-integrations/waymark": {
+   "id": "cms-app-integrations/waymark",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "cms-app-integrations/wordpress-leaflet-map": {
+   "id": "cms-app-integrations/wordpress-leaflet-map",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "cms-app-integrations/wp-extensions-leaflet-map": {
+   "id": "cms-app-integrations/wp-extensions-leaflet-map",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/wp-locations-and-areas": {
+   "id": "cms-app-integrations/wp-locations-and-areas",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/wp-mapit": {
+   "id": "cms-app-integrations/wp-mapit",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/wp-open-user-map": {
+   "id": "cms-app-integrations/wp-open-user-map",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "cms-app-integrations/wptripsummary": {
+   "id": "cms-app-integrations/wptripsummary",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "data-providers/leaflet-campgrounds": {
+   "id": "data-providers/leaflet-campgrounds",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "data-providers/leaflet-coworkingview": {
+   "id": "data-providers/leaflet-coworkingview",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "data-providers/leaflet-freietonne": {
+   "id": "data-providers/leaflet-freietonne",
+   "npm": "leaflet-freie-tonne",
+   "version": "2.1.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "data-providers/leaflet-geographphotos": {
+   "id": "data-providers/leaflet-geographphotos",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "data-providers/leaflet-osmdatapicker": {
+   "id": "data-providers/leaflet-osmdatapicker",
+   "npm": "leaflet.osmdatapicker",
+   "version": "0.1.2",
+   "level": "global-only",
+   "detail": "TypeError: Cannot set properties of undefined (setting 'OSMDataPicker')",
+   "esm": "TypeError: Cannot set properties of undefined (setting 'OSMDataPicker')",
+   "global": "ok"
+  },
+  "data-providers/leaflet-overpass-layer": {
+   "id": "data-providers/leaflet-overpass-layer",
+   "npm": "leaflet-overpass-layer",
+   "version": "2.9.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Control')"
+  },
+  "data-providers/leaflet-rainviewer": {
+   "id": "data-providers/leaflet-rainviewer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "data-providers/leaflet-timedimension-rainviewer": {
+   "id": "data-providers/leaflet-timedimension-rainviewer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "data-providers/leaflet-trails": {
+   "id": "data-providers/leaflet-trails",
+   "npm": "leaflet-trails",
+   "version": "0.3.4",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "data-providers/leaflet-weather": {
+   "id": "data-providers/leaflet-weather",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "data-providers/leafletenvironmentallayers": {
+   "id": "data-providers/leafletenvironmentallayers",
+   "npm": "leaflet-environmental-layers",
+   "version": "2.4.9",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-environmental-layers\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-environmental-layers\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-environmental-layers\""
+  },
+  "data-providers/leafletgeoserverrequest": {
+   "id": "data-providers/leafletgeoserverrequest",
+   "npm": "leaflet-geoserver-request",
+   "version": "1.3.0",
+   "level": "fails",
+   "detail": "TypeError: L.FeatureGroup.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.FeatureGroup.extend is not a function"
+  },
+  "data-providers/leafletwikipedia": {
+   "id": "data-providers/leafletwikipedia",
+   "npm": "leaflet-wikipedia",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "TypeError: i.Icon.extend is not a function",
+   "esm": "TypeError: i.Icon.extend is not a function",
+   "global": "TypeError: i.Icon.extend is not a function"
+  },
+  "data-providers/windyleafletplugin": {
+   "id": "data-providers/windyleafletplugin",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "dataviz/echarts-extension-leaflet": {
+   "id": "dataviz/echarts-extension-leaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "dataviz/geogrid-js": {
+   "id": "dataviz/geogrid-js",
+   "npm": "geogrid.js",
+   "version": "0.1.6",
+   "level": "install-failed",
+   "detail": "npm install: npm error enoent | npm error A complete log of this run can be found in: /home/runner/work/leaflet2-check/leaflet2-check/index/.cache/probe/tmpvb4w2f25/.npm/_logs/2026-12-10T19_52_29_042Z-debug-0.log"
+  },
+  "dataviz/jquerystorymap": {
+   "id": "dataviz/jquerystorymap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "dataviz/leaflet-canvasflowmaplayer": {
+   "id": "dataviz/leaflet-canvasflowmaplayer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "dataviz/leaflet-city-mapper": {
+   "id": "dataviz/leaflet-city-mapper",
+   "npm": "leaflet-city-mapper",
+   "version": "0.1.2",
+   "level": "global-only",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Map')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Map')",
+   "global": "ok"
+  },
+  "dataviz/leaflet-customlayer": {
+   "id": "dataviz/leaflet-customlayer",
+   "npm": "leaflet-customlayer",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Layer')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Layer')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Layer')"
+  },
+  "dataviz/leaflet-d3svgoverlay": {
+   "id": "dataviz/leaflet-d3svgoverlay",
+   "npm": "leaflet-d3-svg-overlay",
+   "version": "2.2.0",
+   "level": "fails",
+   "detail": "D3 SVG Overlay for Leaflet requires D3 library loaded first",
+   "esm": "D3 SVG Overlay for Leaflet requires D3 library loaded first",
+   "global": "D3 SVG Overlay for Leaflet requires D3 library loaded first"
+  },
+  "dataviz/leaflet-data-visualization-framework": {
+   "id": "dataviz/leaflet-data-visualization-framework",
+   "npm": "leaflet-dvf",
+   "version": "0.3.1",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "dataviz/leaflet-dataclassification": {
+   "id": "dataviz/leaflet-dataclassification",
+   "npm": "leaflet-dataclassification",
+   "version": "2.0.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "dataviz/leaflet-gleo": {
+   "id": "dataviz/leaflet-gleo",
+   "npm": "leaflet.gleo",
+   "version": "0.3.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"gleo/Platina.mjs\"",
+   "esm": "Error: bundle: Could not resolve \"gleo/Platina.mjs\"",
+   "global": "Error: bundle: Could not resolve \"gleo/Platina.mjs\""
+  },
+  "dataviz/leaflet-glify": {
+   "id": "dataviz/leaflet-glify",
+   "npm": "leaflet.glify",
+   "version": "3.3.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "dataviz/leaflet-glify-layer": {
+   "id": "dataviz/leaflet-glify-layer",
+   "npm": "leaflet-glify-layer",
+   "version": "0.0.6",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.glify\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.glify\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.glify\""
+  },
+  "dataviz/leaflet-migration": {
+   "id": "dataviz/leaflet-migration",
+   "npm": "leaflet.migration",
+   "version": "2.3.8",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Layer')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Layer')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Layer')"
+  },
+  "dataviz/leaflet-migrationlayer": {
+   "id": "dataviz/leaflet-migrationlayer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "dataviz/leaflet-pixioverlay": {
+   "id": "dataviz/leaflet-pixioverlay",
+   "npm": "leaflet-pixi-overlay",
+   "version": "1.9.5",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"pixi.js\"",
+   "esm": "Error: bundle: Could not resolve \"pixi.js\"",
+   "global": "Error: bundle: Could not resolve \"pixi.js\""
+  },
+  "dataviz/leaflet-soundrings": {
+   "id": "dataviz/leaflet-soundrings",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "dataviz/leafletpartition": {
+   "id": "dataviz/leafletpartition",
+   "npm": "leaflet-partition",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "dataviz/leafletvelocity": {
+   "id": "dataviz/leafletvelocity",
+   "npm": "leaflet-velocity",
+   "version": "2.1.4",
+   "level": "fails",
+   "detail": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function"
+  },
+  "dataviz/mapstats": {
+   "id": "dataviz/mapstats",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "dataviz/osm-buildings": {
+   "id": "dataviz/osm-buildings",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "edit-geometries/l-geoman": {
+   "id": "edit-geometries/l-geoman",
+   "npm": "@geoman-io/leaflet-geoman-free",
+   "version": "2.20.8",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "edit-geometries/leaflet-control-paintpolygon": {
+   "id": "edit-geometries/leaflet-control-paintpolygon",
+   "npm": "leaflet-paintpolygon",
+   "version": "1.2.1-alpha.1",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "edit-geometries/leaflet-draggablelines": {
+   "id": "edit-geometries/leaflet-draggablelines",
+   "npm": "leaflet-draggable-lines",
+   "version": "3.4.0",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet.Icon.Default is not a constructor",
+   "esm": "TypeError: import_leaflet.Icon.Default is not a constructor",
+   "global": "TypeError: import_leaflet.Icon.Default is not a constructor"
+  },
+  "edit-geometries/leaflet-draw": {
+   "id": "edit-geometries/leaflet-draw",
+   "npm": "leaflet-draw",
+   "version": "1.0.4",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "edit-geometries/leaflet-draw-svg": {
+   "id": "edit-geometries/leaflet-draw-svg",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "edit-geometries/leaflet-editable": {
+   "id": "edit-geometries/leaflet-editable",
+   "npm": "leaflet-editable",
+   "version": "1.3.2",
+   "level": "fails",
+   "detail": "TypeError: L.Evented.extend is not a function",
+   "esm": "TypeError: L.Evented.extend is not a function",
+   "global": "TypeError: L.Evented.extend is not a function"
+  },
+  "edit-geometries/leaflet-editable-polyline": {
+   "id": "edit-geometries/leaflet-editable-polyline",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "edit-geometries/leaflet-freedraw": {
+   "id": "edit-geometries/leaflet-freedraw",
+   "npm": "leaflet-freedraw",
+   "version": "2.15.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "edit-geometries/leaflet-mappaint": {
+   "id": "edit-geometries/leaflet-mappaint",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "edit-geometries/leaflet-partially-editable-polyline": {
+   "id": "edit-geometries/leaflet-partially-editable-polyline",
+   "npm": "leaflet-partially-editable-polyline",
+   "version": "0.4.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "edit-geometries/leaflet-path-drag": {
+   "id": "edit-geometries/leaflet-path-drag",
+   "npm": "leaflet-path-drag",
+   "version": "1.9.5",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'vml')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'vml')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'vml')"
+  },
+  "edit-geometries/leaflet-path-transform": {
+   "id": "edit-geometries/leaflet-path-transform",
+   "npm": "leaflet-path-transform",
+   "version": "1.9.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'vml')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'vml')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'vml')"
+  },
+  "edit-geometries/leaflet-pather": {
+   "id": "edit-geometries/leaflet-pather",
+   "npm": "leaflet-pather",
+   "version": "0.1.17",
+   "level": "fails",
+   "detail": "TypeError: L.FeatureGroup.extend is not a function",
+   "esm": "L.Pather: Leaflet.js is required: http://leafletjs.com/.",
+   "global": "TypeError: L.FeatureGroup.extend is not a function"
+  },
+  "edit-geometries/leaflet-pin": {
+   "id": "edit-geometries/leaflet-pin",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "edit-geometries/leaflet-polydraw": {
+   "id": "edit-geometries/leaflet-polydraw",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "edit-geometries/leaflet-snap": {
+   "id": "edit-geometries/leaflet-snap",
+   "npm": "leaflet-snap",
+   "version": "0.0.6",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "edit-geometries/leaflet-styleeditor": {
+   "id": "edit-geometries/leaflet-styleeditor",
+   "npm": "leaflet-styleeditor",
+   "version": "0.1.21",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "edit-geometries/leaflet-trace": {
+   "id": "edit-geometries/leaflet-trace",
+   "npm": "leaflet-trace",
+   "version": "0.3.1",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Polyline')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Polyline')"
+  },
+  "edit-geometries/leafletcraft": {
+   "id": "edit-geometries/leafletcraft",
+   "npm": "leaflet-craft",
+   "version": "4.1.7",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"ramda\"",
+   "esm": "Error: bundle: Could not resolve \"ramda\"",
+   "global": "Error: bundle: Could not resolve \"ramda\""
+  },
+  "edit-geometries/terra-draw": {
+   "id": "edit-geometries/terra-draw",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "frameworks-build-systems/django-leaflet": {
+   "id": "frameworks-build-systems/django-leaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "frameworks-build-systems/emberleaflet": {
+   "id": "frameworks-build-systems/emberleaflet",
+   "npm": "ember-leaflet",
+   "version": "6.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"fs\"",
+   "esm": "Error: bundle: Could not resolve \"fs\"",
+   "global": "Error: bundle: Could not resolve \"fs\""
+  },
+  "frameworks-build-systems/leaflet-a11y": {
+   "id": "frameworks-build-systems/leaflet-a11y",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "frameworks-build-systems/leaflet-control-angular": {
+   "id": "frameworks-build-systems/leaflet-control-angular",
+   "npm": "leaflet-control-angular",
+   "version": "0.1.4",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "frameworks-build-systems/leaflet-for-r": {
+   "id": "frameworks-build-systems/leaflet-for-r",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "frameworks-build-systems/leaflet-i18n": {
+   "id": "frameworks-build-systems/leaflet-i18n",
+   "npm": "leaflet-i18n",
+   "version": "0.3.5",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "frameworks-build-systems/leaflet-jsf": {
+   "id": "frameworks-build-systems/leaflet-jsf",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "repo-no-git"
+  },
+  "frameworks-build-systems/leaflet-map-builder": {
+   "id": "frameworks-build-systems/leaflet-map-builder",
+   "npm": "leaflet-map-builder",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Evented.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Evented.extend is not a function"
+  },
+  "frameworks-build-systems/leaflet-translate": {
+   "id": "frameworks-build-systems/leaflet-translate",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "frameworks-build-systems/leaflet-zoomlevel-css-class": {
+   "id": "frameworks-build-systems/leaflet-zoomlevel-css-class",
+   "npm": "leaflet-zoomcss",
+   "version": "0.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "frameworks-build-systems/leafletdefaulticoncompatibility": {
+   "id": "frameworks-build-systems/leafletdefaulticoncompatibility",
+   "npm": "leaflet-defaulticon-compatibility",
+   "version": "0.1.2",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'mergeOptions')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'mergeOptions')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'mergeOptions')"
+  },
+  "frameworks-build-systems/leafletmap": {
+   "id": "frameworks-build-systems/leafletmap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "frameworks-build-systems/meteorleaflet": {
+   "id": "frameworks-build-systems/meteorleaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "frameworks-build-systems/ngxleaflet": {
+   "id": "frameworks-build-systems/ngxleaflet",
+   "npm": "@bluehalo/ngx-leaflet",
+   "version": "22.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"@angular/core\"",
+   "esm": "Error: bundle: Could not resolve \"@angular/core\"",
+   "global": "Error: bundle: Could not resolve \"@angular/core\""
+  },
+  "frameworks-build-systems/reactleaflet": {
+   "id": "frameworks-build-systems/reactleaflet",
+   "npm": "react-leaflet-repository",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"react-leaflet-repository\"",
+   "esm": "Error: bundle: Could not resolve \"react-leaflet-repository\"",
+   "global": "Error: bundle: Could not resolve \"react-leaflet-repository\""
+  },
+  "frameworks-build-systems/shadcn-map": {
+   "id": "frameworks-build-systems/shadcn-map",
+   "npm": "shadcn-map",
+   "version": "0.2.7",
+   "level": "fails",
+   "detail": "Error: bundle: No loader is configured for \".svelte\" files: ../.cache/probe/tmpuupnrnc8/p/node_modules/shadcn-map/dist/svelte/components/controls/GeolocateControl.svelte",
+   "esm": "Error: bundle: No loader is configured for \".svelte\" files: ../.cache/probe/tmpuupnrnc8/p/node_modules/shadcn-map/dist/svelte/components/controls/GeolocateControl.svelte",
+   "global": "Error: bundle: No loader is configured for \".svelte\" files: ../.cache/probe/tmpuupnrnc8/p/node_modules/shadcn-map/dist/svelte/components/controls/GeolocateControl.svelte"
+  },
+  "frameworks-build-systems/vleaflet": {
+   "id": "frameworks-build-systems/vleaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "frameworks-build-systems/vue2leaflet": {
+   "id": "frameworks-build-systems/vue2leaflet",
+   "npm": "vue2-leaflet",
+   "version": "2.7.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"vue\"",
+   "esm": "Error: bundle: Could not resolve \"vue\"",
+   "global": "Error: bundle: Could not resolve \"vue\""
+  },
+  "frameworks-build-systems/yaga-leafletng2": {
+   "id": "frameworks-build-systems/yaga-leafletng2",
+   "npm": "@yaga/leaflet-ng2",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"@angular/core\"",
+   "esm": "Error: bundle: Could not resolve \"@angular/core\"",
+   "global": "Error: bundle: Could not resolve \"@angular/core\""
+  },
+  "frameworks-build-systems/yii2-locator": {
+   "id": "frameworks-build-systems/yii2-locator",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geocoding/city-autocomplete-usa": {
+   "id": "geocoding/city-autocomplete-usa",
+   "npm": "leaflet-city-autocomplete-usa",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Control')"
+  },
+  "geocoding/esri-leaflet-geocoder": {
+   "id": "geocoding/esri-leaflet-geocoder",
+   "npm": "esri-leaflet-geocoder",
+   "version": "3.1.7",
+   "level": "fails",
+   "detail": "TypeError: leaflet.Class.extend is not a function",
+   "esm": "TypeError: leaflet.Class.extend is not a function",
+   "global": "TypeError: leaflet.Class.extend is not a function"
+  },
+  "geocoding/geocoding-maptiler": {
+   "id": "geocoding/geocoding-maptiler",
+   "npm": "@maptiler/geocoding-control",
+   "version": "4.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geocoding/l-highlight": {
+   "id": "geocoding/l-highlight",
+   "npm": "leaflet-highlight",
+   "version": "1.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "geocoding/leaflet-autocomplete": {
+   "id": "geocoding/leaflet-autocomplete",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geocoding/leaflet-control-geocoder": {
+   "id": "geocoding/leaflet-control-geocoder",
+   "npm": "leaflet-control-geocoder",
+   "version": "42.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geocoding/leaflet-control-osm-geocoder": {
+   "id": "geocoding/leaflet-control-osm-geocoder",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "geocoding/leaflet-geoapify-address-search": {
+   "id": "geocoding/leaflet-geoapify-address-search",
+   "npm": "@geoapify/leaflet-address-search-plugin",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "geocoding/leaflet-geonames": {
+   "id": "geocoding/leaflet-geonames",
+   "npm": "leaflet-geonames",
+   "version": "0.4.9",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "geocoding/leaflet-geosearch": {
+   "id": "geocoding/leaflet-geosearch",
+   "npm": "leaflet-geosearch",
+   "version": "5.4.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geocoding/leaflet-locationiq-geocoder": {
+   "id": "geocoding/leaflet-locationiq-geocoder",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geocoding/leaflet-opencage-geocoding": {
+   "id": "geocoding/leaflet-opencage-geocoding",
+   "npm": "@opencage/leaflet-opencage-geocoding",
+   "version": "2.5.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null,
+   "next": {
+    "version": "3.0.0-alpha.3",
+    "level": "global-only",
+    "detail": "ReferenceError: L is not defined"
+   }
+  },
+  "geocoding/leaflet-opencage-geosearch": {
+   "id": "geocoding/leaflet-opencage-geosearch",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geocoding/leaflet-search": {
+   "id": "geocoding/leaflet-search",
+   "npm": "@sjaakp/leaflet-search",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "geocoding/leafletgplacesautocomplete": {
+   "id": "geocoding/leafletgplacesautocomplete",
+   "npm": "leaflet-google-places-autocomplete",
+   "version": "0.0.9",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "geocoding/pelias-leaflet-plugin": {
+   "id": "geocoding/pelias-leaflet-plugin",
+   "npm": "pelias-leaflet-plugin",
+   "version": "1.12.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "geoprocessing/arc-js": {
+   "id": "geoprocessing/arc-js",
+   "npm": "arc",
+   "version": "1.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geoprocessing/greinerhormann": {
+   "id": "geoprocessing/greinerhormann",
+   "npm": "greiner-hormann",
+   "version": "1.5.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geoprocessing/leaflet-antimeridian": {
+   "id": "geoprocessing/leaflet-antimeridian",
+   "npm": "leaflet.antimeridian",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Polyline.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Polyline.extend is not a function"
+  },
+  "geoprocessing/leaflet-buffer": {
+   "id": "geoprocessing/leaflet-buffer",
+   "npm": "leaflet-buffer",
+   "version": "0.3.1",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'edit')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'edit')"
+  },
+  "geoprocessing/leaflet-geometryutil": {
+   "id": "geoprocessing/leaflet-geometryutil",
+   "npm": "leaflet-geometryutil",
+   "version": "0.11.0",
+   "level": "fails",
+   "detail": "TypeError: L.extend is not a function",
+   "esm": "TypeError: L.extend is not a function",
+   "global": "TypeError: L.extend is not a function"
+  },
+  "geoprocessing/leaflet-layerindex": {
+   "id": "geoprocessing/leaflet-layerindex",
+   "npm": "leaflet-layerindex",
+   "version": "0.0.3",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "geoprocessing/leaflet-lks94": {
+   "id": "geoprocessing/leaflet-lks94",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geoprocessing/leaflet-quadtree": {
+   "id": "geoprocessing/leaflet-quadtree",
+   "npm": "leaflet-quadtree",
+   "version": "0.0.2",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "TypeError: L.Class.extend is not a function",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "geoprocessing/leaflet-utm": {
+   "id": "geoprocessing/leaflet-utm",
+   "npm": "leaflet.utm",
+   "version": "1.0.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "geoprocessing/leaflet.WorldWrap": {
+   "id": "geoprocessing/leaflet.WorldWrap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "geoprocessing/leafletpip": {
+   "id": "geoprocessing/leafletpip",
+   "npm": "@mapbox/leaflet-pip",
+   "version": "1.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "geoprocessing/leafletspatialprefixtree": {
+   "id": "geoprocessing/leafletspatialprefixtree",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "geoprocessing/proj4leaflet": {
+   "id": "geoprocessing/proj4leaflet",
+   "npm": "proj4leaflet",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: Cannot set properties of undefined (setting '_isProj4Obj')",
+   "esm": "TypeError: Cannot set properties of undefined (setting '_isProj4Obj')",
+   "global": "TypeError: Cannot set properties of undefined (setting '_isProj4Obj')"
+  },
+  "grids-boundaries/leaflet-autograticule": {
+   "id": "grids-boundaries/leaflet-autograticule",
+   "npm": "leaflet-auto-graticule",
+   "version": "2.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "grids-boundaries/leaflet-daynight": {
+   "id": "grids-boundaries/leaflet-daynight",
+   "npm": "leaflet-daynight",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.GridLayer.extend is not a function",
+   "esm": "TypeError: L.GridLayer.extend is not a function",
+   "global": "TypeError: L.GridLayer.extend is not a function"
+  },
+  "grids-boundaries/leaflet-graticule": {
+   "id": "grids-boundaries/leaflet-graticule",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "grids-boundaries/leaflet-india-boundary": {
+   "id": "grids-boundaries/leaflet-india-boundary",
+   "npm": "leaflet-india-boundary",
+   "version": "0.2.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "grids-boundaries/leaflet-latlnggraticule": {
+   "id": "grids-boundaries/leaflet-latlnggraticule",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "grids-boundaries/leaflet-maidenhead": {
+   "id": "grids-boundaries/leaflet-maidenhead",
+   "npm": "leaflet.maidenhead",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.maidenhead\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.maidenhead\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.maidenhead\""
+  },
+  "grids-boundaries/leaflet-polar-graticule": {
+   "id": "grids-boundaries/leaflet-polar-graticule",
+   "npm": "leaflet-polar-graticule",
+   "version": "0.1.3",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "grids-boundaries/leaflet-simplegraticule": {
+   "id": "grids-boundaries/leaflet-simplegraticule",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "grids-boundaries/leaflet-terminator": {
+   "id": "grids-boundaries/leaflet-terminator",
+   "npm": "@joergdietrich/leaflet.terminator",
+   "version": "2.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "grids-boundaries/leaflet-timezones": {
+   "id": "grids-boundaries/leaflet-timezones",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "grids-boundaries/leaflet.countries": {
+   "id": "grids-boundaries/leaflet.countries",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "grids-boundaries/leaflet.regions": {
+   "id": "grids-boundaries/leaflet.regions",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "grids-boundaries/leaflet.us-states": {
+   "id": "grids-boundaries/leaflet.us-states",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "heatmaps/heatcanvas": {
+   "id": "heatmaps/heatcanvas",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "heatmaps/leaflet-heat": {
+   "id": "heatmaps/leaflet-heat",
+   "npm": "leaflet.heat",
+   "version": "1.0.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "heatmaps/leaflet-smoothpolygons": {
+   "id": "heatmaps/leaflet-smoothpolygons",
+   "npm": "leaflet.smoothpolygons",
+   "version": "0.1.1",
+   "level": "fails",
+   "detail": "TypeError: L3.extend is not a function",
+   "esm": "TypeError: L3.extend is not a function",
+   "global": "TypeError: L3.extend is not a function"
+  },
+  "heatmaps/leafletsolrheatmap": {
+   "id": "heatmaps/leafletsolrheatmap",
+   "npm": "leaflet-solr-heatmap",
+   "version": "0.3.0",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "heatmaps/maskcanvas": {
+   "id": "heatmaps/maskcanvas",
+   "npm": "leaflet-maskcanvas",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.GridLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GridLayer.extend is not a function"
+  },
+  "heatmaps/webgl-heatmap": {
+   "id": "heatmaps/webgl-heatmap",
+   "npm": "leaflet-webgl-heatmap",
+   "version": "0.2.7",
+   "level": "fails",
+   "detail": "TypeError: L.Renderer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Renderer.extend is not a function"
+  },
+  "hover-click-popups/leaflet-almostover": {
+   "id": "hover-click-popups/leaflet-almostover",
+   "npm": "leaflet-almostover",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "hover-click-popups/leaflet-cheaplayerat": {
+   "id": "hover-click-popups/leaflet-cheaplayerat",
+   "npm": "leaflet.cheaplayerat",
+   "version": "0.1.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "hover-click-popups/leaflet-clicktolerance": {
+   "id": "hover-click-popups/leaflet-clicktolerance",
+   "npm": "leaflet-clicktolerance",
+   "version": "2.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "hover-click-popups/leaflet-draggable-tooltips": {
+   "id": "hover-click-popups/leaflet-draggable-tooltips",
+   "npm": "@metopio/leaflet-draggable-tooltips",
+   "version": "1.0.5",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "TypeError: L.Handler.extend is not a function",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "hover-click-popups/leaflet-overintent": {
+   "id": "hover-click-popups/leaflet-overintent",
+   "npm": "leaflet-overintent",
+   "version": "1.0.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "hover-click-popups/leaflet-pointable": {
+   "id": "hover-click-popups/leaflet-pointable",
+   "npm": "leaflet-pointable",
+   "version": "0.2.3",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "hover-click-popups/leaflet-popupmovable": {
+   "id": "hover-click-popups/leaflet-popupmovable",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "hover-click-popups/leaflet-rrose": {
+   "id": "hover-click-popups/leaflet-rrose",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "hover-click-popups/leaflet-touch-helper": {
+   "id": "hover-click-popups/leaflet-touch-helper",
+   "npm": "leaflet-touch-helper",
+   "version": "2.0.0",
+   "level": "fails",
+   "detail": "TypeError: L[(intermediate value)(intermediate value)(intermediate value)].extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L[(intermediate value)(intermediate value)(intermediate value)].extend is not a function"
+  },
+  "hover-click-popups/leaflet-underneath": {
+   "id": "hover-click-popups/leaflet-underneath",
+   "npm": "leaflet-underneath",
+   "version": "3.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Evented.extend is not a function",
+   "esm": "TypeError: L.Evented.extend is not a function",
+   "global": "TypeError: L.Evented.extend is not a function"
+  },
+  "hover-click-popups/leaflet-utfgrid": {
+   "id": "hover-click-popups/leaflet-utfgrid",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "hover-click-popups/leafletpopupmodifier": {
+   "id": "hover-click-popups/leafletpopupmodifier",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "layer-switching-legends/L.multiContol": {
+   "id": "layer-switching-legends/L.multiContol",
+   "npm": "leaflet-multicontrol",
+   "version": "1.0.5",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/l-basemapcontrol": {
+   "id": "layer-switching-legends/l-basemapcontrol",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "layer-switching-legends/l-switchasemap": {
+   "id": "layer-switching-legends/l-switchasemap",
+   "npm": "leaflet-switch-basemap",
+   "version": "1.0.6",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/leaflet-activelayers": {
+   "id": "layer-switching-legends/leaflet-activelayers",
+   "npm": "leaflet.active-layers",
+   "version": "0.3.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.active-layers\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.active-layers\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.active-layers\""
+  },
+  "layer-switching-legends/leaflet-autolayers": {
+   "id": "layer-switching-legends/leaflet-autolayers",
+   "npm": "Leaflet.AutoLayers",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/leaflet-basemaps": {
+   "id": "layer-switching-legends/leaflet-basemaps",
+   "npm": "leaflet-basemaps",
+   "version": "0.3.4",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/leaflet-control-layers-inline": {
+   "id": "layer-switching-legends/leaflet-control-layers-inline",
+   "npm": "leaflet-control-layers-inline",
+   "version": "0.2.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "layer-switching-legends/leaflet-control-layers-tree": {
+   "id": "layer-switching-legends/leaflet-control-layers-tree",
+   "npm": "leaflet.control.layers.tree",
+   "version": "1.2.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'extend')"
+  },
+  "layer-switching-legends/leaflet-geojsonlayerswitcher": {
+   "id": "layer-switching-legends/leaflet-geojsonlayerswitcher",
+   "npm": "leaflet-geojson-layer-switcher",
+   "version": "1.1.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "layer-switching-legends/leaflet-groupedlayercontrol": {
+   "id": "layer-switching-legends/leaflet-groupedlayercontrol",
+   "npm": "leaflet-groupedlayercontrol",
+   "version": "0.6.1",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function",
+   "next": {
+    "version": "2.0.0-alpha.1",
+    "level": "fails",
+    "detail": "TypeError: import_leaflet.default.Control.extend is not a function"
+   }
+  },
+  "layer-switching-legends/leaflet-htmllegend": {
+   "id": "layer-switching-legends/leaflet-htmllegend",
+   "npm": "leaflet-html-legend",
+   "version": "0.3.5",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/leaflet-layer-tree-control": {
+   "id": "layer-switching-legends/leaflet-layer-tree-control",
+   "npm": "leaflet-layer-tree",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "layer-switching-legends/leaflet-layertreeplugin": {
+   "id": "layer-switching-legends/leaflet-layertreeplugin",
+   "npm": "leaflet-layer-tree-plugin",
+   "version": "2.0.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-layer-tree-plugin\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-layer-tree-plugin\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-layer-tree-plugin\""
+  },
+  "layer-switching-legends/leaflet-legend": {
+   "id": "layer-switching-legends/leaflet-legend",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "layer-switching-legends/leaflet-panel-layers": {
+   "id": "layer-switching-legends/leaflet-panel-layers",
+   "npm": "leaflet-panel-layers",
+   "version": "1.3.1",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'extend')"
+  },
+  "layer-switching-legends/leaflet-selectlayers": {
+   "id": "layer-switching-legends/leaflet-selectlayers",
+   "npm": "leaflet.select-layers",
+   "version": "0.4.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.select-layers\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.select-layers\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.select-layers\""
+  },
+  "layer-switching-legends/leaflet-styledlayercontrol": {
+   "id": "layer-switching-legends/leaflet-styledlayercontrol",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "layer-switching-legends/leaflet-tilelegend": {
+   "id": "layer-switching-legends/leaflet-tilelegend",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "layer-switching-legends/leafleticonlayers": {
+   "id": "layer-switching-legends/leafleticonlayers",
+   "npm": "leaflet-iconlayers",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "layer-switching-legends/leafletplacegroupspicker": {
+   "id": "layer-switching-legends/leafletplacegroupspicker",
+   "npm": "leaflet-place-groups-picker",
+   "version": "1.12.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-place-groups-picker\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-place-groups-picker\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-place-groups-picker\""
+  },
+  "lines-shapes/l-donut": {
+   "id": "lines-shapes/l-donut",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "lines-shapes/leaflet-arc": {
+   "id": "lines-shapes/leaflet-arc",
+   "npm": "leaflet-arc",
+   "version": "1.0.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "lines-shapes/leaflet-bezier": {
+   "id": "lines-shapes/leaflet-bezier",
+   "npm": "leaflet.bezier",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet2.Path.extend is not a function",
+   "esm": "TypeError: import_leaflet2.Path.extend is not a function",
+   "global": "TypeError: import_leaflet2.Path.extend is not a function"
+  },
+  "lines-shapes/leaflet-curve": {
+   "id": "lines-shapes/leaflet-curve",
+   "npm": "@elfalem/leaflet-curve",
+   "version": "0.9.2",
+   "level": "fails",
+   "detail": "TypeError: L.Path.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Path.extend is not a function"
+  },
+  "lines-shapes/leaflet-ellipse": {
+   "id": "lines-shapes/leaflet-ellipse",
+   "npm": "leaflet-ellipse",
+   "version": "0.9.1",
+   "level": "fails",
+   "detail": "TypeError: L.Path.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Path.extend is not a function"
+  },
+  "lines-shapes/leaflet-geodesic": {
+   "id": "lines-shapes/leaflet-geodesic",
+   "npm": "leaflet.geodesic",
+   "version": "2.7.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null,
+   "next": {
+    "version": "3.0.0-alpha.2",
+    "level": "loads",
+    "detail": null
+   }
+  },
+  "lines-shapes/leaflet-greatcircle": {
+   "id": "lines-shapes/leaflet-greatcircle",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "lines-shapes/leaflet-lineextremities": {
+   "id": "lines-shapes/leaflet-lineextremities",
+   "npm": "leaflet-lineextremities",
+   "version": "0.2.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "lines-shapes/leaflet-polyline-arrugator": {
+   "id": "lines-shapes/leaflet-polyline-arrugator",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "lines-shapes/leaflet-polyline-offset": {
+   "id": "lines-shapes/leaflet-polyline-offset",
+   "npm": "leaflet-polylineoffset",
+   "version": "1.1.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "lines-shapes/leaflet-polylinedecorator": {
+   "id": "lines-shapes/leaflet-polylinedecorator",
+   "npm": "leaflet-polylinedecorator",
+   "version": "1.6.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot add property Symbol, object is not extensible",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot add property Symbol, object is not extensible"
+  },
+  "lines-shapes/leaflet-river": {
+   "id": "lines-shapes/leaflet-river",
+   "npm": "leaflet-river",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.FeatureGroup.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.FeatureGroup.extend is not a function"
+  },
+  "lines-shapes/leaflet-spline": {
+   "id": "lines-shapes/leaflet-spline",
+   "npm": "leaflet-spline",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Path.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Path.extend is not a function"
+  },
+  "lines-shapes/leaflet-starcircle": {
+   "id": "lines-shapes/leaflet-starcircle",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "lines-shapes/leaflet-swoopy": {
+   "id": "lines-shapes/leaflet-swoopy",
+   "npm": "leaflet-swoopy",
+   "version": "3.4.1",
+   "level": "fails",
+   "detail": "TypeError: L.Path.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Path.extend is not a function"
+  },
+  "lines-shapes/leaflet-truesize": {
+   "id": "lines-shapes/leaflet-truesize",
+   "npm": "leaflet-truesize",
+   "version": "3.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "TypeError: L.Layer.extend is not a function",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "lines-shapes/leafletarrowheads": {
+   "id": "lines-shapes/leafletarrowheads",
+   "npm": "leaflet-arrowheads",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: L2.extend is not a function",
+   "esm": "TypeError: L2.extend is not a function",
+   "global": "TypeError: L2.extend is not a function"
+  },
+  "lines-shapes/leafletcorridor": {
+   "id": "lines-shapes/leafletcorridor",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "lines-shapes/leafletdistancemarkers": {
+   "id": "lines-shapes/leafletdistancemarkers",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "lines-shapes/leafletpolycolor": {
+   "id": "lines-shapes/leafletpolycolor",
+   "npm": "leaflet-polycolor",
+   "version": "2.0.5",
+   "level": "fails",
+   "detail": "Error: Cannot find module 'leaflet/src/geometry/LineUtil'",
+   "esm": "Error: Cannot find module 'leaflet/src/geometry/LineUtil'",
+   "global": "Error: Cannot find module 'leaflet/src/geometry/LineUtil'"
+  },
+  "lines-shapes/leafletsemicircle": {
+   "id": "lines-shapes/leafletsemicircle",
+   "npm": "leaflet-semicircle",
+   "version": "2.0.4",
+   "level": "fails",
+   "detail": "TypeError: L.Circle.extend is not a function",
+   "esm": "TypeError: L.Circle.extend is not a function",
+   "global": "TypeError: L.Circle.extend is not a function"
+  },
+  "location-coordinates/geolet": {
+   "id": "location-coordinates/geolet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "location-coordinates/leaflet-boating": {
+   "id": "location-coordinates/leaflet-boating",
+   "npm": "leaflet.boating",
+   "version": "1.4.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "location-coordinates/leaflet-control-compass": {
+   "id": "location-coordinates/leaflet-control-compass",
+   "npm": "leaflet-compass",
+   "version": "1.5.6",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "location-coordinates/leaflet-coordinates": {
+   "id": "location-coordinates/leaflet-coordinates",
+   "npm": "leaflet.coordinates",
+   "version": "0.1.5",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.coordinates\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.coordinates\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.coordinates\""
+  },
+  "location-coordinates/leaflet-coordprojection": {
+   "id": "location-coordinates/leaflet-coordprojection",
+   "npm": "leaflet-coord-projection",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-coord-projection\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-coord-projection\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-coord-projection\""
+  },
+  "location-coordinates/leaflet-locate": {
+   "id": "location-coordinates/leaflet-locate",
+   "npm": "leaflet.locatecontrol",
+   "version": "0.91.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "location-coordinates/leaflet-location-picker": {
+   "id": "location-coordinates/leaflet-location-picker",
+   "npm": "leaflet-locationpicker",
+   "version": "0.3.4",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-locationpicker\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-locationpicker\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-locationpicker\""
+  },
+  "location-coordinates/leaflet-mapcodes": {
+   "id": "location-coordinates/leaflet-mapcodes",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "location-coordinates/leaflet-mousecoordinates": {
+   "id": "location-coordinates/leaflet-mousecoordinates",
+   "npm": "leaflet.mousecoordinate",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "location-coordinates/leaflet-mouseposition": {
+   "id": "location-coordinates/leaflet-mouseposition",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "location-coordinates/leaflet-mouseposition-ts": {
+   "id": "location-coordinates/leaflet-mouseposition-ts",
+   "npm": "leaflet.mouseposition.ts",
+   "version": "0.2.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "location-coordinates/leaflet-mytrack": {
+   "id": "location-coordinates/leaflet-mytrack",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "location-coordinates/leaflet-simple-locate": {
+   "id": "location-coordinates/leaflet-simple-locate",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "location-coordinates/leafletblurredlocation": {
+   "id": "location-coordinates/leafletblurredlocation",
+   "npm": "leaflet-blurred-location",
+   "version": "1.7.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"matchdep\"",
+   "esm": "Error: bundle: Could not resolve \"matchdep\"",
+   "global": "Error: bundle: Could not resolve \"matchdep\""
+  },
+  "location-coordinates/leafletblurredlocationdisplay": {
+   "id": "location-coordinates/leafletblurredlocationdisplay",
+   "npm": "leaflet.blurred-location-display",
+   "version": "1.3.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.blurred-location-display\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.blurred-location-display\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.blurred-location-display\""
+  },
+  "location-coordinates/location-picker": {
+   "id": "location-coordinates/location-picker",
+   "npm": "location-picker",
+   "version": "3.0.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "markers-icons/leaflet-arrowcircle": {
+   "id": "markers-icons/leaflet-arrowcircle",
+   "npm": "leaflet-arrowcircle",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L2.DivIcon.extend is not a function",
+   "esm": "TypeError: L2.DivIcon.extend is not a function",
+   "global": "TypeError: L2.DivIcon.extend is not a function"
+  },
+  "markers-icons/leaflet-awesomemarkers": {
+   "id": "markers-icons/leaflet-awesomemarkers",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-beautifymarkers": {
+   "id": "markers-icons/leaflet-beautifymarkers",
+   "npm": "beautifymarker",
+   "version": "1.0.9",
+   "level": "fails",
+   "detail": "TypeError: L.Icon.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Icon.extend is not a function"
+  },
+  "markers-icons/leaflet-boatmarker": {
+   "id": "markers-icons/leaflet-boatmarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "markers-icons/leaflet-centermarker": {
+   "id": "markers-icons/leaflet-centermarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "markers-icons/leaflet-coloricon": {
+   "id": "markers-icons/leaflet-coloricon",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-coordinatedimagepreview": {
+   "id": "markers-icons/leaflet-coordinatedimagepreview",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-directionmarker": {
+   "id": "markers-icons/leaflet-directionmarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-edgemarker": {
+   "id": "markers-icons/leaflet-edgemarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-extramarkers": {
+   "id": "markers-icons/leaflet-extramarkers",
+   "npm": "leaflet-extra-markers",
+   "version": "2.0.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "markers-icons/leaflet-geotagphoto": {
+   "id": "markers-icons/leaflet-geotagphoto",
+   "npm": "leaflet-geotag-photo",
+   "version": "0.6.2",
+   "level": "fails",
+   "detail": "TypeError: e.Evented.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: e.Evented.extend is not a function"
+  },
+  "markers-icons/leaflet-glmarkers": {
+   "id": "markers-icons/leaflet-glmarkers",
+   "npm": "leaflet.glmarkers",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "markers-icons/leaflet-icon-glyph": {
+   "id": "markers-icons/leaflet-icon-glyph",
+   "npm": "leaflet.icon.glyph",
+   "version": "0.3.0",
+   "level": "fails",
+   "detail": "TypeError: L.Icon.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Icon.extend is not a function"
+  },
+  "markers-icons/leaflet-iconex": {
+   "id": "markers-icons/leaflet-iconex",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-independo-maps": {
+   "id": "markers-icons/leaflet-independo-maps",
+   "npm": "@independo/leaflet-independo-maps",
+   "version": "1.1.11",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null,
+   "next": {
+    "version": "1.1.12-dev.1",
+    "level": "loads",
+    "detail": null
+   }
+  },
+  "markers-icons/leaflet-makimarkers": {
+   "id": "markers-icons/leaflet-makimarkers",
+   "npm": "leaflet-makimarkers",
+   "version": "3.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Icon.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Icon.extend is not a function"
+  },
+  "markers-icons/leaflet-marker-highlight": {
+   "id": "markers-icons/leaflet-marker-highlight",
+   "npm": "leaflet.marker.highlight",
+   "version": "0.0.3",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "markers-icons/leaflet-marker-stack": {
+   "id": "markers-icons/leaflet-marker-stack",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-multi-markers": {
+   "id": "markers-icons/leaflet-multi-markers",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-photo": {
+   "id": "markers-icons/leaflet-photo",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-repeatedmarkers": {
+   "id": "markers-icons/leaflet-repeatedmarkers",
+   "npm": "leaflet.repeatedmarkers",
+   "version": "0.1.1",
+   "level": "fails",
+   "detail": "TypeError: L.GridLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GridLayer.extend is not a function"
+  },
+  "markers-icons/leaflet-rotated-marker": {
+   "id": "markers-icons/leaflet-rotated-marker",
+   "npm": "leaflet-rotatedmarker",
+   "version": "0.2.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "markers-icons/leaflet-signposts": {
+   "id": "markers-icons/leaflet-signposts",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leaflet-sprite": {
+   "id": "markers-icons/leaflet-sprite",
+   "npm": "leaflet-sprite",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"fs\"",
+   "esm": "Error: bundle: Could not resolve \"fs\"",
+   "global": "Error: bundle: Could not resolve \"fs\""
+  },
+  "markers-icons/leaflet-svgshapemarkers": {
+   "id": "markers-icons/leaflet-svgshapemarkers",
+   "npm": "leaflet-svg-shape-markers",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: L.CircleMarker.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.CircleMarker.extend is not a function"
+  },
+  "markers-icons/leaflet-tracksymbol2": {
+   "id": "markers-icons/leaflet-tracksymbol2",
+   "npm": "@arl/leaflet-tracksymbol2",
+   "version": "0.5.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "markers-icons/leaflet-vectormarkers": {
+   "id": "markers-icons/leaflet-vectormarkers",
+   "npm": "Leaflet.vector-markers",
+   "version": "0.0.6",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Icon')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Icon')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Icon')"
+  },
+  "markers-icons/leaflet-webgl-markers": {
+   "id": "markers-icons/leaflet-webgl-markers",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "markers-icons/leafletaistracksymbol": {
+   "id": "markers-icons/leafletaistracksymbol",
+   "npm": "leaflet-ais-tracksymbol",
+   "version": "1.6.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-ais-tracksymbol\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-ais-tracksymbol\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-ais-tracksymbol\""
+  },
+  "markers-icons/leafleticonpulse": {
+   "id": "markers-icons/leafleticonpulse",
+   "npm": "leaflet-pulse-icon",
+   "version": "0.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.DivIcon.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.DivIcon.extend is not a function"
+  },
+  "markers-icons/leafletlabeledcircle": {
+   "id": "markers-icons/leafletlabeledcircle",
+   "npm": "leaflet-labeled-circle",
+   "version": "1.0.3",
+   "level": "fails",
+   "detail": "TypeError: L2.CircleMarker.extend is not a function",
+   "esm": "TypeError: L2.CircleMarker.extend is not a function",
+   "global": "TypeError: L2.CircleMarker.extend is not a function"
+  },
+  "markers-icons/leafletmarkerdirection": {
+   "id": "markers-icons/leafletmarkerdirection",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "markers-icons/leafletsvgicon": {
+   "id": "markers-icons/leafletsvgicon",
+   "npm": "leaflet-svgicon",
+   "version": "0.0.2",
+   "level": "fails",
+   "detail": "TypeError: L.point is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.point is not a function"
+  },
+  "markers-icons/leafletusermarker": {
+   "id": "markers-icons/leafletusermarker",
+   "npm": "leaflet-usermarker",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.divIcon is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.divIcon is not a function"
+  },
+  "measurement/leaflet-floating-measure": {
+   "id": "measurement/leaflet-floating-measure",
+   "npm": "leaflet-floating-measure",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "TypeError: L2.Control.extend is not a function",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "measurement/leaflet-measure-path": {
+   "id": "measurement/leaflet-measure-path",
+   "npm": "leaflet-measure-path",
+   "version": "1.5.0",
+   "level": "fails",
+   "detail": "TypeError: L[(intermediate value)(intermediate value)(intermediate value)].extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L[(intermediate value)(intermediate value)(intermediate value)].extend is not a function"
+  },
+  "measurement/leaflet-measure-polygon": {
+   "id": "measurement/leaflet-measure-polygon",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "measurement/leaflet-measurecontrol": {
+   "id": "measurement/leaflet-measurecontrol",
+   "npm": "leaflet.measurecontrol",
+   "version": "1.2.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "measurement/leaflet-nauticscale": {
+   "id": "measurement/leaflet-nauticscale",
+   "npm": "leaflet.nauticscale",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.nauticscale\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.nauticscale\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.nauticscale\""
+  },
+  "measurement/leaflet-polylinemeasure": {
+   "id": "measurement/leaflet-polylinemeasure",
+   "npm": "leaflet.polylinemeasure",
+   "version": "3.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "measurement/leaflet-topo-scale": {
+   "id": "measurement/leaflet-topo-scale",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "measurement/leafletbetterscale": {
+   "id": "measurement/leafletbetterscale",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "measurement/leafletgraphicscale": {
+   "id": "measurement/leafletgraphicscale",
+   "npm": "@kalisio/leaflet-graphicscale",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "measurement/leafletmeasure": {
+   "id": "measurement/leafletmeasure",
+   "npm": "leaflet-measure",
+   "version": "3.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "measurement/leafletruler": {
+   "id": "measurement/leafletruler",
+   "npm": "leaflet-ruler",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "TypeError: L2.Control.extend is not a function",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "minimaps-synced-maps/leaflet-WorldMiniMap": {
+   "id": "minimaps-synced-maps/leaflet-WorldMiniMap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "minimaps-synced-maps/leaflet-globeminimap": {
+   "id": "minimaps-synced-maps/leaflet-globeminimap",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "otro-repo"
+  },
+  "minimaps-synced-maps/leaflet-google": {
+   "id": "minimaps-synced-maps/leaflet-google",
+   "npm": "leaflet-google",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-google\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-google\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-google\""
+  },
+  "minimaps-synced-maps/leaflet-layerscontrolminimap": {
+   "id": "minimaps-synced-maps/leaflet-layerscontrolminimap",
+   "npm": "leaflet.layerscontrol-minimap",
+   "version": "1.0.21",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'extend')"
+  },
+  "minimaps-synced-maps/leaflet-magnifyingglass": {
+   "id": "minimaps-synced-maps/leaflet-magnifyingglass",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "minimaps-synced-maps/leaflet-minimap": {
+   "id": "minimaps-synced-maps/leaflet-minimap",
+   "npm": "leaflet-minimap",
+   "version": "3.6.1",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "TypeError: L2.Control.extend is not a function",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "minimaps-synced-maps/leaflet-sync": {
+   "id": "minimaps-synced-maps/leaflet-sync",
+   "npm": "leaflet.sync",
+   "version": "0.2.4",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "minimaps-synced-maps/leafletclonelayer": {
+   "id": "minimaps-synced-maps/leafletclonelayer",
+   "npm": "leaflet-clonelayer",
+   "version": "1.0.7",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "navigation/drustack--leaflet.resetview": {
+   "id": "navigation/drustack--leaflet.resetview",
+   "npm": "@drustack/leaflet.resetview",
+   "version": "1.9.2",
+   "level": "fails",
+   "detail": "TypeError: e.Control.extend is not a function",
+   "esm": "TypeError: e.Control.extend is not a function",
+   "global": "TypeError: e.Control.extend is not a function"
+  },
+  "navigation/drustack--leaflet.syncview": {
+   "id": "navigation/drustack--leaflet.syncview",
+   "npm": "@drustack/leaflet.syncview",
+   "version": "1.9.3",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Control')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Control')"
+  },
+  "navigation/l-draggableenhancer": {
+   "id": "navigation/l-draggableenhancer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "navigation/l-sleep": {
+   "id": "navigation/l-sleep",
+   "npm": "leaflet-sleep",
+   "version": "0.5.2",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-bookmarks": {
+   "id": "navigation/leaflet-bookmarks",
+   "npm": "leaflet-bookmarks",
+   "version": "0.5.1",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet.default.Popup.extend is not a function",
+   "esm": "TypeError: import_leaflet.default.Popup.extend is not a function",
+   "global": "TypeError: import_leaflet.default.Popup.extend is not a function"
+  },
+  "navigation/leaflet-boxzoom": {
+   "id": "navigation/leaflet-boxzoom",
+   "npm": "leaflet-control-boxzoom",
+   "version": "1.5.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-control-resizer": {
+   "id": "navigation/leaflet-control-resizer",
+   "npm": "leaflet.control.resizer",
+   "version": "0.0.1",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "navigation/leaflet-doubletouchdragzoom": {
+   "id": "navigation/leaflet-doubletouchdragzoom",
+   "npm": "@petoc/leaflet-double-touch-drag-zoom",
+   "version": "1.0.3",
+   "level": "fails",
+   "detail": "TypeError: L2.Handler.extend is not a function",
+   "esm": "TypeError: L2.Handler.extend is not a function",
+   "global": "TypeError: L2.Handler.extend is not a function"
+  },
+  "navigation/leaflet-freezy": {
+   "id": "navigation/leaflet-freezy",
+   "npm": "@mrubli/leaflet-freezy",
+   "version": "0.0.3",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-fullscreen": {
+   "id": "navigation/leaflet-fullscreen",
+   "npm": "leaflet.fullscreen",
+   "version": "5.3.3",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet.Control.extend is not a function",
+   "esm": "TypeError: import_leaflet.Control.extend is not a function",
+   "global": "TypeError: import_leaflet.Control.extend is not a function"
+  },
+  "navigation/leaflet-fullscreen2": {
+   "id": "navigation/leaflet-fullscreen2",
+   "npm": "leaflet-fullscreen",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-gesture-handling-raruto": {
+   "id": "navigation/leaflet-gesture-handling-raruto",
+   "npm": "@raruto/leaflet-gesture-handling",
+   "version": "1.6.3",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of null (reading 'split')",
+   "esm": "TypeError: Cannot destructure property 'Handler' of 'globalThis.L' as it is undefined.",
+   "global": "TypeError: Cannot read properties of null (reading 'split')"
+  },
+  "navigation/leaflet-gesturehandling": {
+   "id": "navigation/leaflet-gesturehandling",
+   "npm": "leaflet-gesture-handling",
+   "version": "1.2.2",
+   "level": "fails",
+   "detail": "TypeError: L.Handler.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Handler.extend is not a function"
+  },
+  "navigation/leaflet-pancontrol": {
+   "id": "navigation/leaflet-pancontrol",
+   "npm": "leaflet.pancontrol",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-restoreview": {
+   "id": "navigation/leaflet-restoreview",
+   "npm": "@makina-corpus/leaflet.restoreview",
+   "version": "1.1.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "navigation/leaflet-rotate": {
+   "id": "navigation/leaflet-rotate",
+   "npm": "leaflet-rotate",
+   "version": "0.6.2",
+   "level": "global-only",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'version')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'version')",
+   "global": "ok"
+  },
+  "navigation/leaflet-zoombox": {
+   "id": "navigation/leaflet-zoombox",
+   "npm": "leaflet-zoombox",
+   "version": "0.5.2",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "navigation/leaflet-zoomex": {
+   "id": "navigation/leaflet-zoomex",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "navigation/leaflet-zoomhome": {
+   "id": "navigation/leaflet-zoomhome",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "navigation/leaflet-zoomslider": {
+   "id": "navigation/leaflet-zoomslider",
+   "npm": "leaflet.zoomslider",
+   "version": "0.7.1",
+   "level": "fails",
+   "detail": "TypeError: L.Draggable.extend is not a function",
+   "esm": "TypeError: L.Draggable.extend is not a function",
+   "global": "TypeError: L.Draggable.extend is not a function"
+  },
+  "navigation/leafletactivearea": {
+   "id": "navigation/leafletactivearea",
+   "npm": "leaflet-active-area",
+   "version": "1.4.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "navigation/leaflethash": {
+   "id": "navigation/leaflethash",
+   "npm": "leaflet-hash",
+   "version": "0.2.1",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "navigation/leaflethistory": {
+   "id": "navigation/leaflethistory",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-animations/leaflet-animatedmarker": {
+   "id": "overlay-animations/leaflet-animatedmarker",
+   "npm": "leaflet.animatedmarker",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.animatedmarker\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.animatedmarker\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.animatedmarker\""
+  },
+  "overlay-animations/leaflet-antpath": {
+   "id": "overlay-animations/leaflet-antpath",
+   "npm": "leaflet-ant-path",
+   "version": "1.3.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot set properties of undefined (setting 'antPath')",
+   "esm": "TypeError: Cannot set properties of undefined (setting 'antPath')",
+   "global": "TypeError: Cannot set properties of undefined (setting 'antPath')"
+  },
+  "overlay-animations/leaflet-bouncemarker": {
+   "id": "overlay-animations/leaflet-bouncemarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-animations/leaflet-drift-marker": {
+   "id": "overlay-animations/leaflet-drift-marker",
+   "npm": "leaflet-drift-marker",
+   "version": "2.1.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null,
+   "next": {
+    "version": "3.0.0-beta.1",
+    "level": "loads",
+    "detail": null
+   }
+  },
+  "overlay-animations/leaflet-magicmarker": {
+   "id": "overlay-animations/leaflet-magicmarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "overlay-animations/leaflet-marker-slideto": {
+   "id": "overlay-animations/leaflet-marker-slideto",
+   "npm": "leaflet.marker.slideto",
+   "version": "0.3.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "overlay-animations/leaflet-markerplayer": {
+   "id": "overlay-animations/leaflet-markerplayer",
+   "npm": "leaflet.markerplayer",
+   "version": "0.3.1",
+   "level": "fails",
+   "detail": "Error: Cannot find module 'leaflet/dist/leaflet-src.esm.js'",
+   "esm": "Error: Cannot find module 'leaflet/dist/leaflet-src.esm.js'",
+   "global": "Error: Cannot find module 'leaflet/dist/leaflet-src.esm.js'"
+  },
+  "overlay-animations/leaflet-motion": {
+   "id": "overlay-animations/leaflet-motion",
+   "npm": "leaflet.motion",
+   "version": "0.3.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.motion\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.motion\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.motion\""
+  },
+  "overlay-animations/leaflet-movemarker": {
+   "id": "overlay-animations/leaflet-movemarker",
+   "npm": "l.movemarker",
+   "version": "0.0.12",
+   "level": "fails",
+   "detail": "TypeError: L.Marker.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Marker.extend is not a function"
+  },
+  "overlay-animations/leaflet-movingmarker": {
+   "id": "overlay-animations/leaflet-movingmarker",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "overlay-animations/leaflet-path-dashflow": {
+   "id": "overlay-animations/leaflet-path-dashflow",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-animations/leaflet-polyline-snakeanim": {
+   "id": "overlay-animations/leaflet-polyline-snakeanim",
+   "npm": "leaflet.polyline.snakeanim",
+   "version": "0.2.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "overlay-animations/leaflet-radar": {
+   "id": "overlay-animations/leaflet-radar",
+   "npm": "leaflet-radar",
+   "version": "1.1.0-0",
+   "level": "fails",
+   "detail": "TypeError: L.Canvas.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Canvas.extend is not a function"
+  },
+  "overlay-animations/leaflet-radar-scan": {
+   "id": "overlay-animations/leaflet-radar-scan",
+   "npm": "leaflet-radar-scan",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "Error: Leaflet must be loaded before L.RadarScan",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "overlay-animations/leaflet-rain": {
+   "id": "overlay-animations/leaflet-rain",
+   "npm": "leaflet-rain",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Polygon')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Polygon')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Polygon')"
+  },
+  "overlay-animations/leaflet-smoothmarkerbouncing": {
+   "id": "overlay-animations/leaflet-smoothmarkerbouncing",
+   "npm": "leaflet.smooth_marker_bouncing",
+   "version": "3.1.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "overlay-animations/leaflet-trackplayer": {
+   "id": "overlay-animations/leaflet-trackplayer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-animations/leaflet-transitionedicon": {
+   "id": "overlay-animations/leaflet-transitionedicon",
+   "npm": "leaflet-transitionedicon",
+   "version": "0.2.1",
+   "level": "fails",
+   "detail": "TypeError: L.Icon.extend is not a function",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Marker')",
+   "global": "TypeError: L.Icon.extend is not a function"
+  },
+  "overlay-animations/leaflet.marker-motion": {
+   "id": "overlay-animations/leaflet.marker-motion",
+   "npm": "leaflet.marker-motion",
+   "version": "0.8.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "overlay-animations/leafletpointanimator": {
+   "id": "overlay-animations/leafletpointanimator",
+   "npm": "leaflet-point-animator",
+   "version": "0.0.5",
+   "level": "fails",
+   "detail": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function"
+  },
+  "overlay-animations/leaflettemporalgeojson": {
+   "id": "overlay-animations/leaflettemporalgeojson",
+   "npm": "leaflet-temporal-geojson",
+   "version": "0.4.0",
+   "level": "fails",
+   "detail": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: (intermediate value)(intermediate value)(intermediate value).extend is not a function"
+  },
+  "overlay-data-formats/leaflet-betterfilelayer": {
+   "id": "overlay-data-formats/leaflet-betterfilelayer",
+   "npm": "leaflet-better-filelayer",
+   "version": "2.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "overlay-data-formats/leaflet-encoded": {
+   "id": "overlay-data-formats/leaflet-encoded",
+   "npm": "polyline-encoded",
+   "version": "0.0.9",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "overlay-data-formats/leaflet-filelayer": {
+   "id": "overlay-data-formats/leaflet-filelayer",
+   "npm": "leaflet-filelayer",
+   "version": "1.3.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"togeojson\"",
+   "esm": "Error: bundle: Could not resolve \"togeojson\"",
+   "global": "Error: bundle: Could not resolve \"togeojson\""
+  },
+  "overlay-data-formats/leaflet-geocsv": {
+   "id": "overlay-data-formats/leaflet-geocsv",
+   "npm": "leaflet-geocsv",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "overlay-data-formats/leaflet-gpx": {
+   "id": "overlay-data-formats/leaflet-gpx",
+   "npm": "leaflet-gpx",
+   "version": "2.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Icon.Default is not a constructor",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Icon.Default is not a constructor",
+   "next": {
+    "version": "3.0.0-beta.3",
+    "level": "loads",
+    "detail": null
+   }
+  },
+  "overlay-data-formats/leaflet-kmz": {
+   "id": "overlay-data-formats/leaflet-kmz",
+   "npm": "leaflet-kmz",
+   "version": "1.1.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "overlay-data-formats/leaflet-layerjson": {
+   "id": "overlay-data-formats/leaflet-layerjson",
+   "npm": "leaflet-layerjson",
+   "version": "0.3.4",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "overlay-data-formats/leaflet-shapefile": {
+   "id": "overlay-data-formats/leaflet-shapefile",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "overlay-data-formats/leafletcsvtiles": {
+   "id": "overlay-data-formats/leafletcsvtiles",
+   "npm": "leaflet-csvtiles",
+   "version": "0.5.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"fs\"",
+   "esm": "Error: bundle: Could not resolve \"fs\"",
+   "global": "Error: bundle: Could not resolve \"fs\""
+  },
+  "overlay-data-formats/leafletgeopackage": {
+   "id": "overlay-data-formats/leafletgeopackage",
+   "npm": "@ngageoint/leaflet-geopackage",
+   "version": "4.1.3",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"path\"",
+   "esm": "Error: bundle: Could not resolve \"path\"",
+   "global": "Error: bundle: Could not resolve \"path\""
+  },
+  "overlay-data-formats/leafletkml": {
+   "id": "overlay-data-formats/leafletkml",
+   "npm": "leaflet-kml",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "TypeError: L.FeatureGroup.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.FeatureGroup.extend is not a function"
+  },
+  "overlay-data-formats/leafletomnivore": {
+   "id": "overlay-data-formats/leafletomnivore",
+   "npm": "@mapbox/leaflet-omnivore",
+   "version": "0.3.4",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "overlay-data-formats/leafletwfst": {
+   "id": "overlay-data-formats/leafletwfst",
+   "npm": "leaflet-wfst",
+   "version": "2.0.1-beta.27",
+   "level": "fails",
+   "detail": "TypeError: Cannot add property request, object is not extensible",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot add property request, object is not extensible"
+  },
+  "overlay-data-formats/plugins-by-pavel-shramov": {
+   "id": "overlay-data-formats/plugins-by-pavel-shramov",
+   "npm": "leaflet-plugins",
+   "version": "3.4.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-plugins\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-plugins\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-plugins\""
+  },
+  "overlay-data-formats/qgis2web": {
+   "id": "overlay-data-formats/qgis2web",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-data-formats/s57-parser-leaflet": {
+   "id": "overlay-data-formats/s57-parser-leaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "overlay-data-formats/wicket": {
+   "id": "overlay-data-formats/wicket",
+   "npm": "wicket",
+   "version": "1.3.8",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "print-export/leaflet-bigimage": {
+   "id": "print-export/leaflet-bigimage",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "print-export/leaflet-browser-print": {
+   "id": "print-export/leaflet-browser-print",
+   "npm": "leaflet.browser.print",
+   "version": "2.0.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.browser.print\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.browser.print\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.browser.print\""
+  },
+  "print-export/leaflet-print": {
+   "id": "print-export/leaflet-print",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "print-export/leafleteasyprint": {
+   "id": "print-export/leafleteasyprint",
+   "npm": "leaflet-easyprint",
+   "version": "2.1.9",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "print-export/leafletimage": {
+   "id": "print-export/leafletimage",
+   "npm": "leaflet-image",
+   "version": "0.4.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "print-export/leafletrouteprint": {
+   "id": "print-export/leafletrouteprint",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "raster-formats/allmaps-leaflet": {
+   "id": "raster-formats/allmaps-leaflet",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "raster-formats/georasterlayer": {
+   "id": "raster-formats/georasterlayer",
+   "npm": "georaster-layer-for-leaflet",
+   "version": "4.1.2",
+   "level": "fails",
+   "detail": "TypeError: L.GridLayer.extend is not a function",
+   "esm": "TypeError: L.GridLayer.extend is not a function",
+   "global": "TypeError: L.GridLayer.extend is not a function"
+  },
+  "raster-formats/l-tilelayer-wmts": {
+   "id": "raster-formats/l-tilelayer-wmts",
+   "npm": "@alcalin/leaflet-tilelayer-wmts",
+   "version": "2.0.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "raster-formats/leaflet-imageoverlay-ogcapi": {
+   "id": "raster-formats/leaflet-imageoverlay-ogcapi",
+   "npm": "leaflet-imageoverlay-ogcapi",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.ImageOverlay.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.ImageOverlay.extend is not a function"
+  },
+  "raster-formats/leaflet-tilelayer-mbtiles": {
+   "id": "raster-formats/leaflet-tilelayer-mbtiles",
+   "npm": "Leaflet.TileLayer.MBTiles",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "raster-formats/leaflet-tilelayer-wmts": {
+   "id": "raster-formats/leaflet-tilelayer-wmts",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "raster-formats/leaflet-wms": {
+   "id": "raster-formats/leaflet-wms",
+   "npm": "leaflet.wms",
+   "version": "0.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "TypeError: L.Layer.extend is not a function",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "raster-formats/leafletgeotiff": {
+   "id": "raster-formats/leafletgeotiff",
+   "npm": "leaflet-geotiff-2",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.ImageOverlay.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.ImageOverlay.extend is not a function"
+  },
+  "raster-formats/leafletiiif": {
+   "id": "raster-formats/leafletiiif",
+   "npm": "leaflet-iiif",
+   "version": "3.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "raster-formats/leafletrastercoords": {
+   "id": "raster-formats/leafletrastercoords",
+   "npm": "leaflet-rastercoords",
+   "version": "1.0.6",
+   "level": "fails",
+   "detail": "TypeError: Cannot set properties of undefined (setting 'prototype')",
+   "esm": "TypeError: Cannot set properties of undefined (setting 'prototype')",
+   "global": "TypeError: Cannot set properties of undefined (setting 'prototype')",
+   "next": {
+    "version": "2.0.0-1",
+    "level": "fails",
+    "detail": "TypeError: Cannot set properties of undefined (setting 'prototype')"
+   }
+  },
+  "raster-formats/leaflettilejson": {
+   "id": "raster-formats/leaflettilejson",
+   "npm": "leaflet-tilejson",
+   "version": "1.0.0-rc4",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"proj4leaflet\"",
+   "esm": "Error: bundle: Could not resolve \"proj4leaflet\"",
+   "global": "Error: bundle: Could not resolve \"proj4leaflet\""
+  },
+  "raster-formats/tilelayer-deepzoom": {
+   "id": "raster-formats/tilelayer-deepzoom",
+   "npm": "leaflet-deepzoom",
+   "version": "2.0.2",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "realtime-dynamic-data/leaflet-ajax": {
+   "id": "realtime-dynamic-data/leaflet-ajax",
+   "npm": "leaflet-ajax",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "TypeError: L.GeoJSON.extend is not a function",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "realtime-dynamic-data/leaflet-dynamic-service-loader": {
+   "id": "realtime-dynamic-data/leaflet-dynamic-service-loader",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "realtime-dynamic-data/leaflet-geosse": {
+   "id": "realtime-dynamic-data/leaflet-geosse",
+   "npm": "leaflet-geosse",
+   "version": "1.2.4",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "realtime-dynamic-data/leaflet-liveupdate": {
+   "id": "realtime-dynamic-data/leaflet-liveupdate",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "realtime-dynamic-data/leaflet-realtime": {
+   "id": "realtime-dynamic-data/leaflet-realtime",
+   "npm": "leaflet-realtime",
+   "version": "2.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "realtime-dynamic-data/leaflet-ugeojson": {
+   "id": "realtime-dynamic-data/leaflet-ugeojson",
+   "npm": "leaflet-ugeojson",
+   "version": "2.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.GeoJSON.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GeoJSON.extend is not a function"
+  },
+  "routing/leaflet-reachability": {
+   "id": "routing/leaflet-reachability",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "routing/leaflet-routeboxer": {
+   "id": "routing/leaflet-routeboxer",
+   "npm": "leaflet-routeboxer",
+   "version": "1.0.4",
+   "level": "fails",
+   "detail": "TypeError: L.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.extend is not a function"
+  },
+  "routing/leaflet-routing-machine": {
+   "id": "routing/leaflet-routing-machine",
+   "npm": "leaflet-routing-machine",
+   "version": "3.2.12",
+   "level": "fails",
+   "detail": "TypeError: L.Class.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Class.extend is not a function"
+  },
+  "routing/leaflet-travelnotes": {
+   "id": "routing/leaflet-travelnotes",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "routing/targomo-js": {
+   "id": "routing/targomo-js",
+   "npm": "@targomo/core",
+   "version": "0.7.18",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "search-filter/l-tagfilterbutton": {
+   "id": "search-filter/l-tagfilterbutton",
+   "npm": "leaflet-tag-filter-button",
+   "version": "0.0.5",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-tag-filter-button\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-tag-filter-button\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-tag-filter-button\""
+  },
+  "search-filter/leaflet-animatedsearchbox": {
+   "id": "search-filter/leaflet-animatedsearchbox",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "search-filter/leaflet-geojsonautocomplete": {
+   "id": "search-filter/leaflet-geojsonautocomplete",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "search-filter/leaflet-pinsearch": {
+   "id": "search-filter/leaflet-pinsearch",
+   "npm": "leaflet.pinsearch",
+   "version": "1.0.5",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "search-filter/leaflet-search": {
+   "id": "search-filter/leaflet-search",
+   "npm": "leaflet-search",
+   "version": "4.0.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "search-filter/leafletcustomsearchbox": {
+   "id": "search-filter/leafletcustomsearchbox",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "search-filter/leafletfusesearch": {
+   "id": "search-filter/leafletfusesearch",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "sidebars-panels/leaflet-loading": {
+   "id": "sidebars-panels/leaflet-loading",
+   "npm": "leaflet-loading",
+   "version": "0.1.24",
+   "level": "fails",
+   "detail": "TypeError: L2.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L2.Control.extend is not a function"
+  },
+  "sidebars-panels/leaflet-messagebox": {
+   "id": "sidebars-panels/leaflet-messagebox",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "sidebars-panels/leaflet-notifications": {
+   "id": "sidebars-panels/leaflet-notifications",
+   "npm": "leaflet-notifications",
+   "version": "1.0.7",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "sidebars-panels/leaflet-sidepanel": {
+   "id": "sidebars-panels/leaflet-sidepanel",
+   "npm": "leaflet.sidepanel",
+   "version": "1.2.4",
+   "level": "fails",
+   "detail": "TypeError: Cannot set properties of undefined (setting 'sidepanel')",
+   "esm": "TypeError: Cannot set properties of undefined (setting 'sidepanel')",
+   "global": "TypeError: Cannot set properties of undefined (setting 'sidepanel')"
+  },
+  "sidebars-panels/leaflet-slidemenu": {
+   "id": "sidebars-panels/leaflet-slidemenu",
+   "npm": "leaflet-slidemenu",
+   "version": "0.4.1",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "sidebars-panels/leaflet-spin": {
+   "id": "sidebars-panels/leaflet-spin",
+   "npm": "leaflet-spin",
+   "version": "1.1.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "sidebars-panels/leaflet.superbar": {
+   "id": "sidebars-panels/leaflet.superbar",
+   "npm": "leaflet.superbar",
+   "version": "0.1.3",
+   "level": "fails",
+   "detail": "Error: Automatic publicPath is not supported in this browser",
+   "esm": "Error: Automatic publicPath is not supported in this browser",
+   "global": "Error: Automatic publicPath is not supported in this browser"
+  },
+  "sidebars-panels/leafletcontrolwindow": {
+   "id": "sidebars-panels/leafletcontrolwindow",
+   "npm": "leaflet-control-window",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "sidebars-panels/leafletsidebar": {
+   "id": "sidebars-panels/leafletsidebar",
+   "npm": "leaflet-sidebar",
+   "version": "0.2.4",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "sidebars-panels/leafletsidebarv2": {
+   "id": "sidebars-panels/leafletsidebarv2",
+   "npm": "leaflet-sidebar-v2",
+   "version": "3.2.3",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "sidebars-panels/sidebarv2": {
+   "id": "sidebars-panels/sidebarv2",
+   "npm": "sidebar-v2",
+   "version": "0.4.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"sidebar-v2\"",
+   "esm": "Error: bundle: Could not resolve \"sidebar-v2\"",
+   "global": "Error: bundle: Could not resolve \"sidebar-v2\""
+  },
+  "styling-labels/leaflet-geojsoncss": {
+   "id": "styling-labels/leaflet-geojsoncss",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "styling-labels/leaflet-highlightablelayers": {
+   "id": "styling-labels/leaflet-highlightablelayers",
+   "npm": "leaflet-highlightable-layers",
+   "version": "4.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "styling-labels/leaflet-labels-renderer": {
+   "id": "styling-labels/leaflet-labels-renderer",
+   "npm": "leaflet-labels-renderer",
+   "version": "1.0.1",
+   "level": "fails",
+   "detail": "ReferenceError: CanvasRenderingContext2D is not defined",
+   "esm": "ReferenceError: CanvasRenderingContext2D is not defined",
+   "global": "ReferenceError: CanvasRenderingContext2D is not defined"
+  },
+  "styling-labels/leaflet-labeltextcollision": {
+   "id": "styling-labels/leaflet-labeltextcollision",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "styling-labels/leaflet-mapwithlabels": {
+   "id": "styling-labels/leaflet-mapwithlabels",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "styling-labels/leaflet-pattern": {
+   "id": "styling-labels/leaflet-pattern",
+   "npm": "leaflet.pattern",
+   "version": "0.1.0",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Events')",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Events')"
+  },
+  "styling-labels/leaflet-polygon-fillPattern-canvas": {
+   "id": "styling-labels/leaflet-polygon-fillPattern-canvas",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "styling-labels/leaflet-roughcanvas": {
+   "id": "styling-labels/leaflet-roughcanvas",
+   "npm": "leaflet-roughcanvas",
+   "version": "1.0.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-roughcanvas\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-roughcanvas\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-roughcanvas\""
+  },
+  "styling-labels/leaflet-streetlabels": {
+   "id": "styling-labels/leaflet-streetlabels",
+   "npm": "leaflet-streetlabels",
+   "version": "1.0.5",
+   "level": "fails",
+   "detail": "TypeError: L.Canvas.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Canvas.extend is not a function"
+  },
+  "styling-labels/leaflet-textpath": {
+   "id": "styling-labels/leaflet-textpath",
+   "npm": "leaflet-textpath",
+   "version": "1.3.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "styling-labels/leafletchoropleth": {
+   "id": "styling-labels/leafletchoropleth",
+   "npm": "leaflet-choropleth",
+   "version": "1.1.4",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "styling-labels/leafletlayervisibility": {
+   "id": "styling-labels/leafletlayervisibility",
+   "npm": "leaflet-layervisibility",
+   "version": "0.1.0-post1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "styling-labels/leafletpolygon-fillpattern": {
+   "id": "styling-labels/leafletpolygon-fillpattern",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "styling-labels/leafletsimplestyle": {
+   "id": "styling-labels/leafletsimplestyle",
+   "npm": "leaflet-simplestyle",
+   "version": "1.2.4",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "tile-image-display/leaflet-control-opacity": {
+   "id": "tile-image-display/leaflet-control-opacity",
+   "npm": "leaflet.control.opacity",
+   "version": "1.6.0",
+   "level": "fails",
+   "detail": "Error: bundle: Cannot assign to \"i\" because it is a constant",
+   "esm": "Error: bundle: Cannot assign to \"i\" because it is a constant",
+   "global": "Error: bundle: Cannot assign to \"i\" because it is a constant"
+  },
+  "tile-image-display/leaflet-control-sidebyside": {
+   "id": "tile-image-display/leaflet-control-sidebyside",
+   "npm": "leaflet-side-by-side",
+   "version": "2.2.0",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "TypeError: L.Control.extend is not a function",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "tile-image-display/leaflet-custom-headers": {
+   "id": "tile-image-display/leaflet-custom-headers",
+   "npm": "leaflet-custom-headers",
+   "version": "1.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "tile-image-display/leaflet-distortableimage": {
+   "id": "tile-image-display/leaflet-distortableimage",
+   "npm": "leaflet-distortableimage",
+   "version": "0.21.9",
+   "level": "fails",
+   "detail": "TypeError: self.addEventListener is not a function",
+   "esm": "TypeError: self.addEventListener is not a function",
+   "global": "TypeError: self.addEventListener is not a function"
+  },
+  "tile-image-display/leaflet-distortablevideo": {
+   "id": "tile-image-display/leaflet-distortablevideo",
+   "npm": "leaflet-distortable-video",
+   "version": "1.1.1",
+   "level": "fails",
+   "detail": "TypeError: L.VideoOverlay.extend is not a function",
+   "esm": "TypeError: L.VideoOverlay.extend is not a function",
+   "global": "TypeError: L.VideoOverlay.extend is not a function"
+  },
+  "tile-image-display/leaflet-imageoverlay-arrugator": {
+   "id": "tile-image-display/leaflet-imageoverlay-arrugator",
+   "npm": "leaflet.imageoverlay.arrugator",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: L.Layer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Layer.extend is not a function"
+  },
+  "tile-image-display/leaflet-imageoverlay-rotate": {
+   "id": "tile-image-display/leaflet-imageoverlay-rotate",
+   "npm": "leaflet-imageoverlay-rotated",
+   "version": "0.2.1",
+   "level": "fails",
+   "detail": "TypeError: L.ImageOverlay.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.ImageOverlay.extend is not a function"
+  },
+  "tile-image-display/leaflet-multispectral": {
+   "id": "tile-image-display/leaflet-multispectral",
+   "npm": "leaflet-multispectral",
+   "version": "0.0.2",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-multispectral\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-multispectral\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-multispectral\""
+  },
+  "tile-image-display/leaflet-nontiledlayers": {
+   "id": "tile-image-display/leaflet-nontiledlayers",
+   "npm": "leaflet.nontiledlayer",
+   "version": "1.0.9",
+   "level": "fails",
+   "detail": "TypeError: L.latLngBounds is not a function",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Layer')",
+   "global": "TypeError: L.latLngBounds is not a function"
+  },
+  "tile-image-display/leaflet-tilelayer-canvas": {
+   "id": "tile-image-display/leaflet-tilelayer-canvas",
+   "npm": "tilelayer-canvas",
+   "version": "1.1.6",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "tile-image-display/leaflet-tilelayer-colorfilter": {
+   "id": "tile-image-display/leaflet-tilelayer-colorfilter",
+   "npm": "leaflet.tilelayer.colorfilter",
+   "version": "2.0.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "tile-image-display/leaflet-tilelayer-colorizr": {
+   "id": "tile-image-display/leaflet-tilelayer-colorizr",
+   "npm": "leaflet-tilelayer-colorizr",
+   "version": "1.0.7",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "tile-image-display/leaflet-tilelayer-colorpicker": {
+   "id": "tile-image-display/leaflet-tilelayer-colorpicker",
+   "npm": "leaflet-tilelayer-colorpicker",
+   "version": "0.1.0",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "tile-image-display/leaflet-tilelayer-gl": {
+   "id": "tile-image-display/leaflet-tilelayer-gl",
+   "npm": "leaflet.tilelayer.gl",
+   "version": "2.4.1",
+   "level": "fails",
+   "detail": "TypeError: L.GridLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.GridLayer.extend is not a function"
+  },
+  "tile-image-display/leaflet-tilelayer-gloperations": {
+   "id": "tile-image-display/leaflet-tilelayer-gloperations",
+   "npm": "leaflet.tilelayer.gloperations",
+   "version": "0.4.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "tile-image-display/leaflet-tilelayer-mask": {
+   "id": "tile-image-display/leaflet-tilelayer-mask",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "tile-image-display/leaflet-tilelayer-pixelfilter": {
+   "id": "tile-image-display/leaflet-tilelayer-pixelfilter",
+   "npm": "leaflet-tilelayer-pixelfilter",
+   "version": "1.3.2",
+   "level": "fails",
+   "detail": "TypeError: L.TileLayer.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.TileLayer.extend is not a function"
+  },
+  "tile-image-display/leaflet-transparency": {
+   "id": "tile-image-display/leaflet-transparency",
+   "npm": "leaflet-transparency",
+   "version": "0.1.1",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "tile-image-display/leaflet-wms-crop": {
+   "id": "tile-image-display/leaflet-wms-crop",
+   "npm": "leaflet-wms-crop",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'extend')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'extend')"
+  },
+  "tile-image-display/leaflet-wms-gutter": {
+   "id": "tile-image-display/leaflet-wms-gutter",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "tile-image-display/tilelayer-boundarycanvas": {
+   "id": "tile-image-display/tilelayer-boundarycanvas",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "tile-image-display/tilelayer-grayscale": {
+   "id": "tile-image-display/tilelayer-grayscale",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "tile-load/leaflet-edgebuffer": {
+   "id": "tile-load/leaflet-edgebuffer",
+   "npm": "leaflet-edgebuffer",
+   "version": "1.0.7",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "tile-load/leaflet-functionaltilelayer": {
+   "id": "tile-load/leaflet-functionaltilelayer",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "tile-load/leaflet-gridlayer-fadeout": {
+   "id": "tile-load/leaflet-gridlayer-fadeout",
+   "npm": "leaflet.gridlayer.fadeout",
+   "version": "0.1.0",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "tile-load/leaflet-offline": {
+   "id": "tile-load/leaflet-offline",
+   "npm": "leaflet.offline",
+   "version": "3.2.2",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "tile-load/leaflet-tilecorrection": {
+   "id": "tile-load/leaflet-tilecorrection",
+   "npm": "leaflet-tilecorrection",
+   "version": "1.1.3",
+   "level": "fails",
+   "detail": "Error: Cannot find module 'leaflet/src/geometry/Point'",
+   "esm": "Error: Cannot find module 'leaflet/src/geometry/Point'",
+   "global": "Error: Cannot find module 'leaflet/src/geometry/Point'"
+  },
+  "tile-load/leaflet-tilelayer-fallback": {
+   "id": "tile-load/leaflet-tilelayer-fallback",
+   "npm": "leaflet.tilelayer.fallback",
+   "version": "1.0.4",
+   "level": "fails",
+   "detail": "TypeError: i.TileLayer.extend is not a function",
+   "esm": "TypeError: i.TileLayer.extend is not a function",
+   "global": "TypeError: i.TileLayer.extend is not a function"
+  },
+  "tile-load/tilelayer-cordova": {
+   "id": "tile-load/tilelayer-cordova",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "time-elevation/LeafletSlider-LocalTimeV2": {
+   "id": "time-elevation/LeafletSlider-LocalTimeV2",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "time-elevation/leaflet-calendar": {
+   "id": "time-elevation/leaflet-calendar",
+   "npm": "leaflet-calendar",
+   "version": "1.1.9",
+   "level": "fails",
+   "detail": "TypeError: L.Control.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.Control.extend is not a function"
+  },
+  "time-elevation/leaflet-elevation": {
+   "id": "time-elevation/leaflet-elevation",
+   "npm": "leaflet.elevation",
+   "version": "0.0.3",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet.elevation\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet.elevation\"",
+   "global": "Error: bundle: Could not resolve \"leaflet.elevation\""
+  },
+  "time-elevation/leaflet-elevation-raruto": {
+   "id": "time-elevation/leaflet-elevation-raruto",
+   "npm": "@raruto/leaflet-elevation",
+   "version": "3.0.2",
+   "level": "global-only",
+   "detail": "ReferenceError: L is not defined",
+   "esm": "ReferenceError: L is not defined",
+   "global": "ok"
+  },
+  "time-elevation/leaflet-gridlayer-relief": {
+   "id": "time-elevation/leaflet-gridlayer-relief",
+   "npm": "leaflet-relief",
+   "version": "1.7.0",
+   "level": "fails",
+   "detail": "TypeError: e.GridLayer.extend is not a function",
+   "esm": "TypeError: e.GridLayer.extend is not a function",
+   "global": "TypeError: e.GridLayer.extend is not a function"
+  },
+  "time-elevation/leaflet-heightgraph": {
+   "id": "time-elevation/leaflet-heightgraph",
+   "npm": "leaflet.heightgraph",
+   "version": "1.4.0",
+   "level": "fails",
+   "detail": "TypeError: t2.Control.extend is not a function",
+   "esm": "TypeError: t2.Control.extend is not a function",
+   "global": "TypeError: t2.Control.extend is not a function"
+  },
+  "time-elevation/leaflet-hex-timeslider": {
+   "id": "time-elevation/leaflet-hex-timeslider",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "time-elevation/leaflet-hotline": {
+   "id": "time-elevation/leaflet-hotline",
+   "npm": "leaflet-hotline",
+   "version": "0.4.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "time-elevation/leaflet-timedimension": {
+   "id": "time-elevation/leaflet-timedimension",
+   "npm": "leaflet-timedimension",
+   "version": "1.2.0",
+   "level": "fails",
+   "detail": "TypeError: (L2.Layer || L2.Class).extend is not a function",
+   "esm": "TypeError: (L2.Layer || L2.Class).extend is not a function",
+   "global": "TypeError: (L2.Layer || L2.Class).extend is not a function"
+  },
+  "time-elevation/leaflet-timeline": {
+   "id": "time-elevation/leaflet-timeline",
+   "npm": "leaflet.timeline",
+   "version": "1.6.0",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet.default.GeoJSON.extend is not a function",
+   "esm": "TypeError: import_leaflet.default.GeoJSON.extend is not a function",
+   "global": "TypeError: import_leaflet.default.GeoJSON.extend is not a function"
+  },
+  "time-elevation/leaflet-timeline-control": {
+   "id": "time-elevation/leaflet-timeline-control",
+   "npm": "leaflet.timeline.control",
+   "version": "1.0.2",
+   "level": "fails",
+   "detail": "TypeError: Cannot set properties of undefined (setting 'timeline')",
+   "esm": "TypeError: Cannot set properties of undefined (setting 'timeline')",
+   "global": "TypeError: Cannot set properties of undefined (setting 'timeline')"
+  },
+  "time-elevation/leaflet-timelineslider": {
+   "id": "time-elevation/leaflet-timelineslider",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "sin-package-json"
+  },
+  "time-elevation/leaflet-timeslider": {
+   "id": "time-elevation/leaflet-timeslider",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "time-elevation/leaflet-topography": {
+   "id": "time-elevation/leaflet-topography",
+   "npm": "leaflet-topography",
+   "version": "0.2.1",
+   "level": "fails",
+   "detail": "TypeError: leaflet__WEBPACK_IMPORTED_MODULE_0__.GridLayer.extend is not a function",
+   "esm": "TypeError: leaflet__WEBPACK_IMPORTED_MODULE_0__.GridLayer.extend is not a function",
+   "global": "TypeError: leaflet__WEBPACK_IMPORTED_MODULE_0__.GridLayer.extend is not a function"
+  },
+  "time-elevation/leaflet-trackplayback": {
+   "id": "time-elevation/leaflet-trackplayback",
+   "npm": "leaflet-plugin-trackplayback",
+   "version": "1.0.5",
+   "level": "fails",
+   "detail": "TypeError: Cannot read properties of undefined (reading 'Class')",
+   "esm": "TypeError: Cannot read properties of undefined (reading 'Class')",
+   "global": "TypeError: Cannot read properties of undefined (reading 'Class')"
+  },
+  "time-elevation/leafletplayback": {
+   "id": "time-elevation/leafletplayback",
+   "npm": null,
+   "version": null,
+   "level": "not-on-npm",
+   "detail": "no-publicado"
+  },
+  "vector-tiles/basemaps-leaflet-maptilersdk": {
+   "id": "vector-tiles/basemaps-leaflet-maptilersdk",
+   "npm": "@maptiler/leaflet-maptilersdk",
+   "version": "4.1.1",
+   "level": "fails",
+   "detail": "TypeError: import_leaflet.default.Layer.extend is not a function",
+   "esm": "TypeError: import_leaflet.default.Layer.extend is not a function",
+   "global": "TypeError: import_leaflet.default.Layer.extend is not a function"
+  },
+  "vector-tiles/geojsonvt": {
+   "id": "vector-tiles/geojsonvt",
+   "npm": "geojson-vt",
+   "version": "5.0.4",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "vector-tiles/leaflet-maplibre": {
+   "id": "vector-tiles/leaflet-maplibre",
+   "npm": "@maplibre/maplibre-gl-leaflet",
+   "version": "0.1.4",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"maplibre-gl\"",
+   "esm": "Error: bundle: Could not resolve \"maplibre-gl\"",
+   "global": "Error: bundle: Could not resolve \"maplibre-gl\""
+  },
+  "vector-tiles/leaflet-vectorgrid": {
+   "id": "vector-tiles/leaflet-vectorgrid",
+   "npm": "leaflet.vectorgrid",
+   "version": "1.3.0",
+   "level": "fails",
+   "detail": "TypeError: L.SVG.extend is not a function",
+   "esm": "ReferenceError: L is not defined",
+   "global": "TypeError: L.SVG.extend is not a function"
+  },
+  "vector-tiles/leaflet-vectortilelayer": {
+   "id": "vector-tiles/leaflet-vectortilelayer",
+   "npm": "leaflet-vector-tile-layer",
+   "version": "0.17.1",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
+  },
+  "vector-tiles/leafletgeojsonvt": {
+   "id": "vector-tiles/leafletgeojsonvt",
+   "npm": "leaflet-geojson-vt",
+   "version": "1.1.0",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"leaflet-geojson-vt\"",
+   "esm": "Error: bundle: Could not resolve \"leaflet-geojson-vt\"",
+   "global": "Error: bundle: Could not resolve \"leaflet-geojson-vt\""
+  },
+  "vector-tiles/mapboxglleaflet": {
+   "id": "vector-tiles/mapboxglleaflet",
+   "npm": "mapbox-gl-leaflet",
+   "version": "0.0.16",
+   "level": "fails",
+   "detail": "Error: bundle: Could not resolve \"mapbox-gl\"",
+   "esm": "Error: bundle: Could not resolve \"mapbox-gl\"",
+   "global": "Error: bundle: Could not resolve \"mapbox-gl\""
+  },
+  "vector-tiles/protomaps-leaflet": {
+   "id": "vector-tiles/protomaps-leaflet",
+   "npm": "protomaps-leaflet",
+   "version": "5.1.0",
+   "level": "loads",
+   "detail": null,
+   "esm": "ok",
+   "global": null
   }
  }
 }
