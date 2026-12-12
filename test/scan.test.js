@@ -82,6 +82,33 @@ test('dual-support code (MIGRATION.md section 11) is not reported', () => {
   assert.deepStrictEqual(ids('L.Layer.prototype.options.pane = "x";'), ['prototype-options']);
 });
 
+test('ignore-next-line comment skips findings on the next line only', () => {
+  assert.deepStrictEqual(ids('// leaflet2-check-ignore-next-line\nL.marker([1,2]);\nL.marker([3,4]);'), ['factory-function']);
+  assert.deepStrictEqual(scanText('/* leaflet2-check-ignore-next-line */\nL.marker([1,2]);\nL.marker([3,4]);', 'a.ts').map((f) => f.line), [3]);
+  assert.deepStrictEqual(ids('L.marker([1,2]); // leaflet2-check-ignore-next-line\nL.marker([3,4]);'), ['factory-function']);
+  assert.deepStrictEqual(ids('// leaflet2-check-ignore-next-line\n\nL.marker([1,2]);'), ['factory-function']);
+  // Only a comment that opens with the directive counts; prose that mentions it hides nothing.
+  assert.deepStrictEqual(ids('// TODO: drop the leaflet2-check-ignore-next-line\nL.marker([1,2]);'), ['factory-function']);
+  assert.deepStrictEqual(ids('/**\n * leaflet2-check-ignore-next-line\n */\nL.marker([1,2]);'), []);
+});
+
+test('ignore-next-line with rule ids skips only those rules', () => {
+  const src = "L.Util.extend({}, L.marker([1,2]));";
+  assert.deepStrictEqual(ids(src), ['util-removed', 'factory-function']);
+  assert.deepStrictEqual(ids(`// leaflet2-check-ignore-next-line factory-function\n${src}`), ['util-removed']);
+  assert.deepStrictEqual(ids(`/* leaflet2-check-ignore-next-line util-removed, factory-function */\n${src}`), []);
+  assert.deepStrictEqual(ids(`// leaflet2-check-ignore-next-line mouse-event-name -- on purpose\n${src}`), ['util-removed', 'factory-function']);
+});
+
+test('ignore-next-line works in HTML comments and not inside strings', () => {
+  const tag = '<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>';
+  assert.strictEqual(ids(`<!-- leaflet2-check-ignore-next-line -->\n${tag}\n${tag}`, 'index.html').length, 1);
+  assert.deepStrictEqual(ids(`<!-- leaflet2-check-ignore-next-line factory-function -->\n${tag}`, 'index.html'), ['classic-script-tag']);
+  assert.deepStrictEqual(ids(`<!-- leaflet2-check-ignore-next-line classic-script-tag -->\n${tag}`, 'index.html'), []);
+  assert.deepStrictEqual(ids("const s = '// leaflet2-check-ignore-next-line';\nL.marker([1,2]);"), ['factory-function']);
+  assert.deepStrictEqual(ids('// leaflet2-check-ignore-next-line-later\nL.marker([1,2]);'), ['factory-function']);
+});
+
 test('circle radius as second argument', () => {
   assert.ok(ids('L.circle([1, 2], 200);').includes('circle-radius-argument'));
   assert.ok(ids('new L.Circle(latlng, 50).addTo(map);').includes('circle-radius-argument'));

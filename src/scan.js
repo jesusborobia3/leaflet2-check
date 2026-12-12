@@ -28,7 +28,8 @@ function lineOf(starts, index) {
 }
 
 // Blank out comments, keeping offsets and newlines, so commented-out code is not reported.
-function stripComments(text, isCss, blankStrings = false) {
+// When `comments` is an array, the [start, end) offsets of each comment are pushed to it.
+function stripComments(text, isCss, blankStrings = false, comments = null) {
   const out = text.split('');
   const n = text.length;
   let i = 0;
@@ -50,17 +51,20 @@ function stripComments(text, isCss, blankStrings = false) {
       const end = text.indexOf('*/', i + 2);
       const stop = end === -1 ? n : end + 2;
       for (let k = i; k < stop; k++) if (out[k] !== '\n') out[k] = ' ';
+      if (comments) comments.push([i, stop]);
       i = stop; continue;
     }
     if (!isCss && c === '/' && d === '/' && (i === 0 || text[i - 1] !== ':')) {
       let k = i;
       while (k < n && text[k] !== '\n') out[k++] = ' ';
+      if (comments) comments.push([i, k]);
       i = k; continue;
     }
     if (c === '<' && text.startsWith('<!--', i)) {
       const end = text.indexOf('-->', i + 4);
       const stop = end === -1 ? n : end + 3;
       for (let k = i; k < stop; k++) if (out[k] !== '\n') out[k] = ' ';
+      if (comments) comments.push([i, stop]);
       i = stop; continue;
     }
     i++;
@@ -77,6 +81,28 @@ function isGuarded(lines, line) {
   return false;
 }
 
+// `leaflet2-check-ignore-next-line [rule-id ...]` in a comment silences findings on the line after
+// the comment: all of them, or only the listed rule ids. Returns a Map of 0-based line -> Set of
+// rule ids, or null for every rule. The directive must open the comment (or a line of a block
+// comment, after any leading `*`), so prose that merely mentions it does not hide anything.
+const IGNORE_NEXT_LINE = /(?:^|\n)[ \t*]*leaflet2-check-ignore-next-line(?![\w-])([^\n]*)/;
+function ignoredLines(text, comments, starts) {
+  const ignored = new Map();
+  for (const [start, end] of comments) {
+    const body = text.slice(start, end).replace(/^(\/\/|\/\*|<!--)/, '').replace(/(\*\/|-->)$/, '');
+    const m = IGNORE_NEXT_LINE.exec(body);
+    if (!m) continue;
+    const line = lineOf(starts, end - 1) + 1;
+    const ids = m[1].split(' --')[0].split(/[\s,]+/).filter(Boolean);
+    if (!ids.length) { ignored.set(line, null); continue; }
+    if (ignored.has(line) && ignored.get(line) === null) continue;
+    const set = ignored.get(line) || new Set();
+    for (const id of ids) set.add(id);
+    ignored.set(line, set);
+  }
+  return ignored;
+}
+
 function scopesFor(file) {
   const ext = path.extname(file).toLowerCase();
   const scopes = new Set();
@@ -90,9 +116,11 @@ function scanText(text, file) {
   const scopes = scopesFor(file);
   if (!scopes.size) return [];
   const isCss = CSS_EXT.has(path.extname(file).toLowerCase());
-  const clean = stripComments(text, isCss);
+  const comments = [];
+  const clean = stripComments(text, isCss, false, comments);
   const bare = isCss ? clean : stripComments(text, false, true);
   const starts = lineStarts(text);
+  const ignored = ignoredLines(text, comments, starts);
   const lines = text.split('\n');
   const codeOk = MENTIONS_LEAFLET.test(text);
   const findings = [];
@@ -109,6 +137,7 @@ function scanText(text, file) {
       const offset = m.index + (m[0].length - m[0].trimStart().length);
       const line = lineOf(starts, offset);
       if (rule.scope === 'code' && isGuarded(lines, line)) continue;
+      if (ignored.has(line) && (ignored.get(line) === null || ignored.get(line).has(rule.id))) continue;
       for (const item of items) {
         findings.push({
           file,

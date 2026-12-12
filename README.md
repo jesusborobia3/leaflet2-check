@@ -65,6 +65,7 @@ It is a pattern scanner, not a type checker:
 - Files that never mention Leaflet are skipped, so `$(el).on('mouseover')` in an unrelated file is not reported.
 - Code written to run on both versions, as in MIGRATION.md section 11, is not reported: a `??` fallback on the same line (`L.ZoomControl ?? L.Control.Zoom`) or a Leaflet version check in the five lines above.
 - `node_modules`, `dist`, `build`, `vendor` and `*.min.js` are skipped. Pass a file directly to scan a bundled plugin.
+- To silence one intentional line, put `// leaflet2-check-ignore-next-line` (or `/* */`, `<!-- -->`) on the line above it; add rule ids (`// leaflet2-check-ignore-next-line factory-function`) to skip only those rules.
 
 Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A rule that is wrong or missing is a bug: please open an issue with the line of code.
 
