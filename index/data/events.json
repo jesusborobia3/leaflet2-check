@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-21",
+  "id": "geocoding/leaflet-opencage-geocoding",
+  "name": "Leaflet.OpenCage.Geocoding",
+  "kind": "changed",
+  "from": "loads",
+  "to": "loads",
+  "version": "2.6.0",
+  "next_from": "global-only",
+  "next_to": null,
+  "next_version": null,
+  "leaflet_from": "2.0.0-beta.6",
+  "leaflet": "2.0.0-beta.6"
+ },
+ {
+  "date": "2026-12-21",
+  "id": "overlay-animations/leaflet-antpath",
+  "name": "Leaflet.AntPath",
+  "kind": "changed",
+  "from": "fails",
+  "to": "not-on-npm",
+  "version": null,
+  "next_from": null,
+  "next_to": null,
+  "next_version": null,
+  "leaflet_from": "2.0.0-beta.6",
+  "leaflet": "2.0.0-beta.6"
+ },
+ {
   "date": "2026-12-14",
   "id": "tile-image-display/leaflet-distortablevideo",
   "name": "Leaflet.DistortableVideo",

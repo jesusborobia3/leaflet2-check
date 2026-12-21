@@ -1948,11 +1948,11 @@
   "category": "frameworks-build-systems",
   "npm": "ember-leaflet",
   "npm_status": "ok",
-  "npm_latest": "6.0.0",
-  "npm_published": "2026-08-14",
+  "npm_latest": "6.1.0",
+  "npm_published": "2026-12-19",
   "npm_dist_tags": {
    "beta": "5.0.0-beta.4",
-   "latest": "6.0.0"
+   "latest": "6.1.0"
   },
   "leaflet_range": "peerDependencies:>= 1.0",
   "deprecated": false
@@ -2138,10 +2138,10 @@
   "category": "frameworks-build-systems",
   "npm": "@bluehalo/ngx-leaflet",
   "npm_status": "ok",
-  "npm_latest": "22.0.0",
-  "npm_published": "2026-06-15",
+  "npm_latest": "22.1.0",
+  "npm_published": "2026-12-16",
   "npm_dist_tags": {
-   "latest": "22.0.0"
+   "latest": "22.1.0"
   },
   "leaflet_range": "peerDependencies:1",
   "deprecated": false
@@ -2412,9 +2412,9 @@
   "name": "Leaflet GeoSearch",
   "repo": "https://github.com/smeijer/leaflet-geosearch",
   "author": "Stephan Meijer",
-  "demo": "https://smeijer.github.io/leaflet-geosearch/",
+  "demo": "https://leaflet-geosearch.meijer.works/",
   "declared_v2": true,
-  "description": "Small geocoding plugin that brings address search to Leaflet, with support for Google, OpenStreetMap Nominatim, Bing, Esri and more. Easily extensible.",
+  "description": "Address search for Leaflet, with providers for OpenStreetMap Nominatim, Photon, Esri, Google, HERE, OpenCage and more. Supports reverse geocoding and several providers in one control. Easily extensible.",
   "id": "geocoding/leaflet-geosearch",
   "category": "geocoding",
   "npm": "leaflet-geosearch",
@@ -2451,14 +2451,12 @@
   "category": "geocoding",
   "npm": "@opencage/leaflet-opencage-geocoding",
   "npm_status": "ok-sin-repo",
-  "npm_latest": "2.5.0",
-  "npm_published": "2026-08-28",
+  "npm_latest": "2.6.0",
+  "npm_published": "2026-12-17",
   "npm_dist_tags": {
-   "legacy": "2.0.0",
-   "alpha": "3.0.0-alpha.3",
-   "latest": "2.5.0"
+   "latest": "2.6.0"
   },
-  "leaflet_range": "dependencies:^1.9",
+  "leaflet_range": "peerDependencies:^1.9.0 || ^2.0.0-beta.1",
   "deprecated": false
  },
  {
@@ -5593,15 +5591,9 @@
   "description": "Animates a polyline with a flowing dash pattern, like ants walking.",
   "id": "overlay-animations/leaflet-antpath",
   "category": "overlay-animations",
-  "npm": "leaflet-ant-path",
-  "npm_status": "ok",
-  "npm_latest": "1.3.0",
-  "npm_published": "2019-05-23",
-  "npm_dist_tags": {
-   "latest": "1.3.0"
-  },
-  "leaflet_range": "devDependencies:1.4.0",
-  "deprecated": false
+  "npm": null,
+  "npm_status": "no-publicado",
+  "pkg_name": "leaflet-ant-path-monorepo"
  },
  {
   "name": "Leaflet.BounceMarker",
@@ -7361,10 +7353,10 @@
   "category": "tile-image-display",
   "npm": "leaflet-distortable-video",
   "npm_status": "ok",
-  "npm_latest": "1.3.0",
-  "npm_published": "2026-12-14",
+  "npm_latest": "1.3.1",
+  "npm_published": "2026-12-16",
   "npm_dist_tags": {
-   "latest": "1.3.0"
+   "latest": "1.3.1"
   },
   "leaflet_range": "peerDependencies:^1.1.0 || ^2.0.0-alpha",
   "deprecated": false
