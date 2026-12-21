@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 'use strict';
+const fs = require('fs');
 const path = require('path');
 const { scanPath } = require('../src/scan');
 const { checkDeps, loadIndex } = require('../src/deps');
@@ -11,7 +12,8 @@ Finds Leaflet 1.x code that breaks, or silently changes, on Leaflet 2.0.
 Every finding links to the section of Leaflet's MIGRATION.md that explains it.
 
 Options:
-  --format <text|json|github>  Output format (default: text; github = workflow annotations)
+  --format <text|json|github|sarif>
+                               Output format (default: text; github = workflow annotations; sarif = SARIF 2.1.0)
   --fail-on <error|warning|silent|none>
                                Exit with code 1 if there is a finding at this level or above (default: error)
   --no-silent                  Hide "silent" findings (behaviour changes with no error)
@@ -36,7 +38,7 @@ function parseArgs(argv) {
     else if (a.startsWith('--')) throw new Error(`Unknown option ${a}`);
     else opts.path = a;
   }
-  if (!['text', 'json', 'github'].includes(opts.format)) throw new Error(`Unknown format ${opts.format}`);
+  if (!['text', 'json', 'github', 'sarif'].includes(opts.format)) throw new Error(`Unknown format ${opts.format}`);
   if (!['error', 'warning', 'silent', 'none'].includes(opts.failOn)) throw new Error(`Unknown --fail-on ${opts.failOn}`);
   return opts;
 }
@@ -54,7 +56,8 @@ function main(argv) {
   if (opts.index && !index) { process.stderr.write(`Index not found: ${opts.index}\n`); return 2; }
   findings.unshift(...checkDeps(root, { index }));
   const shown = opts.silent ? findings : findings.filter((f) => f.severity !== 'silent');
-  process.stdout.write(format(shown, { format: opts.format, scanned }));
+  const baseDir = opts.format === 'sarif' && !fs.statSync(root).isDirectory() ? path.dirname(root) : root;
+  process.stdout.write(format(shown, { format: opts.format, scanned, baseDir }));
   if (opts.failOn === 'none') return 0;
   const threshold = LEVEL[opts.failOn];
   return shown.some((f) => LEVEL[f.severity] >= threshold) ? 1 : 0;

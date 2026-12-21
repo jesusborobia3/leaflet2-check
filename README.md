@@ -36,6 +36,14 @@ src/map.js
 
 Each finding shows up as an annotation on the line, so a PR that bumps `leaflet` to 2.x shows what is left to change.
 
+For a SARIF 2.1.0 report, run from the repository root so file paths match the checkout:
+
+```sh
+npx github:jesusborobia3/leaflet2-check . --format sarif --fail-on none > leaflet2.sarif
+```
+
+Upload `leaflet2.sarif` with `github/codeql-action/upload-sarif`. Silent changes appear as notes. `--fail-on none` lets the upload step run even when the report contains errors.
+
 ## Plugins in your package.json
 
 The tool ships with the latest results of the plugin load test below (`index/data/probe.json`). If a dependency in your `package.json` is a plugin from the official list that does not load on Leaflet 2, you get a finding on that line:
