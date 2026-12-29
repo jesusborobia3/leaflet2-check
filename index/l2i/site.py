@@ -28,6 +28,10 @@ LEVELS = {
     "untested": ("Not tested yet", "In the official list but not tested yet."),
 }
 ORDER = list(LEVELS)
+BADGE_COLORS = {
+    "loads": "green", "loads-with-errors": "yellow", "global-only": "orange",
+    "fails": "red", "install-failed": "blueviolet", "not-on-npm": "lightgrey", "untested": "blue",
+}
 
 # npm_status de data/plugins.json (en español en el catálogo) → texto de la web
 NPM_STATUS = {
@@ -232,6 +236,15 @@ def build(data_dir: Path, out_dir: Path, base_url: str = BASE_URL, now: datetime
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "index.html").write_text(render(rs, probe, now.strftime("%Y-%m-%d %H:%M UTC")), encoding="utf-8")
     (out_dir / "feed.xml").write_text(feed(events, base_url, now), encoding="utf-8")
+    badges = out_dir / "badge"
+    for row in rs:
+        path = badges / (row["id"] + ".json")
+        if not path.resolve().is_relative_to(badges.resolve()):
+            raise ValueError(f"Invalid badge id: {row['id']}")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        level = row["level"]
+        badge = {"schemaVersion": 1, "label": "Leaflet 2", "message": level, "color": BADGE_COLORS[level]}
+        path.write_text(json.dumps(badge) + "\n", encoding="utf-8")
     if probe_p.exists():
         shutil.copyfile(probe_p, out_dir / "probe.json")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")

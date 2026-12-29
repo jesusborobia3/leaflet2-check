@@ -81,6 +81,13 @@ Rules are taken from MIGRATION.md at commit `d2ca577` (Leaflet 2.0.0-beta.6). A 
 
 **Results: <https://jesusborobia3.github.io/leaflet2-check/>** (a filterable table of every plugin, what the author declares next to what the test shows, and the first error), with an [RSS feed](https://jesusborobia3.github.io/leaflet2-check/feed.xml) of plugins whose result changes.
 
+To show a plugin’s load result in your README, replace `area-selection/bopenleafletareaselection` in both places with the plugin ID after `#` in its table link. The badge shows the current release, even if a prerelease fixes it.
+
+```md
+[![Leaflet 2 load test](https://img.shields.io/endpoint?url=https://jesusborobia3.github.io/leaflet2-check/badge/area-selection/bopenleafletareaselection.json)](https://jesusborobia3.github.io/leaflet2-check/#area-selection/bopenleafletareaselection)
+```
+
+
 `index/` tests the plugins from the [official Leaflet plugin list](https://leafletjs.com/plugins.html) against Leaflet 2. The list has a `compatible-v2` field, but the authors fill it in themselves and nobody checks it. For each plugin on npm, the index:
 
 1. installs the latest version, and also the newest prerelease (`beta`, `next`, `alpha`...) when it is newer than `latest` (`--ignore-scripts`, with an empty environment),

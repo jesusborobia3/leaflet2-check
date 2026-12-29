@@ -171,3 +171,25 @@ def test_build_and_events_cli(tmp_path):
     assert {"index.html", "feed.xml", "probe.json", ".nojekyll"} <= {p.name for p in out.iterdir()}
     assert len(ET.fromstring((out / "feed.xml").read_text()).findall("./channel/item")) == 2
     assert s["total"] == 6
+
+
+def test_endpoint_badges(tmp_path):
+    catalog = [cat("group/" + level) for level in site.LEVELS]
+    results = {c["id"]: {"level": c["name"]} for c in catalog if c["name"] != "untested"}
+    results["group/fails"]["next"] = {"level": "loads"}
+    (tmp_path / "plugins.json").write_text(json.dumps(catalog))
+    (tmp_path / "probe.json").write_text(json.dumps({"results": results}))
+    site.build(tmp_path, tmp_path / "out", now=NOW)
+    colors = set()
+    for level in site.LEVELS:
+        badge = json.loads((tmp_path / "out/badge/group" / f"{level}.json").read_text())
+        assert badge == {"schemaVersion": 1, "label": "Leaflet 2", "message": level, "color": badge["color"]}
+        colors.add(badge["color"])
+    assert len(colors) == len(site.LEVELS)
+
+
+def test_badge_stays_in_output_directory(tmp_path):
+    (tmp_path / "plugins.json").write_text(json.dumps([cat("../../outside")]))
+    with pytest.raises(ValueError, match="Invalid badge id"):
+        site.build(tmp_path, tmp_path / "out", now=NOW)
+    assert not (tmp_path / "outside.json").exists()
