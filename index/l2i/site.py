@@ -193,7 +193,8 @@ Updated every Monday · Generated {_e(generated)} · <a href="feed.xml">RSS of s
 <h2>What the results mean</h2><ul>{legend}</ul>
 <p>Plugin code is installed with <code>--ignore-scripts</code> and run in a throwaway environment with no credentials.
 Nothing here is sent to the plugins' repositories: if your plugin is listed wrongly, <a href="{REPO_URL}/issues">open an issue here</a>.</p>
-<script>{JS}</script></body></html>
+<script>{JS}</script><script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
 """
 
 
